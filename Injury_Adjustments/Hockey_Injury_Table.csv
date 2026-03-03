@@ -1,0 +1,1371 @@
+TEAM,PLAYER,POSITION,DEPTH,OCT ( 10 ),NOV ( 11 ),DEC ( 12 ),JAN ( 1 ),FEB ( 2 ),MAR ( 3 ),APR ( 4 ),MAY ( 5 ),JUN ( 6 ),CALC_VALUE
+ANA,Leo Carlsson,C,1,14-15,,23-...,...-13,,1-15,,,,8.040
+ANA,Jamie Drysdale,D,2,19-...,...,...-18,,,,,,,3.680
+ANA,Cam Fowler,D,2,,,,,,1,,,,3.680
+ANA,John Gibson,G,1,,1,,7.000,,3,5-9,,,10.470
+ANA,Radko Gudas,D,1,,28,23-29,"3 , 16",,15-...,...-2,,,7.360
+ANA,Adam Henrique,C,4,19,,,,,,,,,2.010
+ANA,Ross Johnston,LW,3,,,,3.000,,,,,,2.680
+ANA,Max Jones,LW,0,,,7,7-31,,"12-15 , 26-...",...-x,,,0.000
+ANA,Alex Killorn,LW,1,14-...,...-1,,20-...,...-15,,,,,8.040
+ANA,Brett Leason,LW,4,,,,15-16,,,,,,2.010
+ANA,Isac Lunderstrom,C,5,14-...,...,...-31,,,,,,,1.608
+ANA,Ilya Lybushkin,D,3,,,,"21 , 25-27",,,,,,2.453
+ANA,Brock McGinn,RW,3,,,,,13-...,...,...-x,,,2.680
+ANA,Mason McTavish,C,2,,,5-18,,9,"3-6 , 17",5-x,,,4.020
+ANA,Pavel Mintyukov,D,3,,,,11-...,...-9,31-...,...-x,,,2.453
+ANA,Ryan Strome,C,3,,1,,3-5,,,,,,2.680
+ANA,Troy Terry,RW,1,,,31-...,...-5,25-29,6,,,,8.040
+ANA,Trevor Zegras,LW,2,,10-...,...-21,11-...,...,...-24,,,,4.020
+ANA,Adam Henrique ( TRADE ),C,4,,,,,,6-...,...-x,,,2.010
+ANA,Ilya Lybushkin ( TRADE ),D,3,,,,,29-...,...,...-x,,,2.453
+ANA,Cutter Gauthier ( TRADE ),LW,2,,,,8-...,...,...,...-x,,,-4.020
+ANA,Jamie Drysdale ( TRADE ),D,2,,,,8-...,...,...,...-x,,,3.680
+BOS,John Beecher,C,5,,,,,,23,,,,1.608
+BOS,Justin Brazeau,RW,0,,,,,,2,4-x,,,0.000
+BOS,Brandon Carlo,D,2,,,,9-18,,,16-x,,,3.680
+BOS,Jake DeBrusk,RW,2,,,,27.000,,,,,,4.020
+BOS,Derek Forbort,D,3,22,2-6,7-...,"...-18 , 27",,7-...,...-x,,,2.453
+BOS,Morgan Geekie,C,3,,9-22,,,,,,,,2.680
+BOS,Matt Grzelcyk,D,2,,2-24,22-27,,22,"2 , 14",,,,3.680
+BOS,Jakub Lauko,LW,4,26-...,...-6,,,19-21,,,,,2.010
+BOS,Hampus Lindholm,D,1,,,,,21-...,...-7,,,,7.360
+BOS,Milan Lucic,C,4,22-...,...-14,,,,,,,,2.010
+BOS,Patrick Maroon,LW,4,,,,,,9-...,...-9,,,2.010
+BOS,Charlie McAvoy,D,1,,,9-16,,,,,,,7.360
+BOS,Matthew Poitras,C,3,,,,"11-18 , 27-...",...,...,...-x,,,2.680
+BOS,Jeremy Swayman,G,2,,,,,,,,,,5.230
+BOS,Linus Ullmark,G,1,,,,11-15,,,,,,10.470
+BOS,James van Riemsdyk,LW,2,,,,6-8,,"14 , 21",,,,4.020
+BOS,Pavel Zacha,C,1,,,13-16,13.000,,,,,,8.040
+BOS,Patrick Maroon ( TRADE ),LW,4,,,,,,8-...,...-x,,,-2.010
+BOS,Andrew Peeke ( TRADE ),D,2,,,,,,8-...,...-x,,,-3.680
+BUF,Zach Benson,LW,5,21-23,1-14,,,,,,,,1.608
+BUF,Brandon Biro,LW,0,,4-11,,,,,,,,0.000
+BUF,Eric Comrie,G,2,,,,,,,,,,5.230
+BUF,Dylan Cozens,C,2,,4-7,,17.000,,,,,,4.020
+BUF,Rasmus Dahlin,D,1,,,7,,,,,,,7.360
+BUF,Zemgus Girgensons,LW,4,,25-...,...-30,27.000,,,7,,,2.010
+BUF,Jordan Greenway,LW,3,,,3-19,,,9,2-5,,,2.680
+BUF,Erik Johnson,D,2,,,,20-27,"23 , 29-...",...-7,,,,3.680
+BUF,Henri Jokiharju,D,4,,14-17,,,,,,,,1.840
+BUF,Tyson Jost,C,4,,,,,,24-27,,,,2.010
+BUF,Devon Levi,G,3,,,,,,,,,,3.490
+BUF,Ukko-Pekka Luukkonen,G,1,,,5-9,,15,,,,,10.470
+BUF,Kyle Okposo,RW,4,,,,4-9,,,,,,2.010
+BUF,Victor Olofsson,RW,3,,,,9.000,21-23,,,,,2.680
+BUF,Owen Power,D,2,,,,,13-23,,,,,3.680
+BUF,Jack Quinn,RW,2,12-...,...,...-16,,6-...,...-24,,,,4.020
+BUF,Lukas Rousek,RW,5,,,,,,27-30,,,,1.608
+BUF,Mattias Samuelsson,D,1,,4-10,11,"15-17 , 24-...",...,...,...-x,,,7.360
+BUF,Matthew Savoie,C,0,12-...,...-7,,,,,,,,0.000
+BUF,Jeff Skinner,LW,1,,,15-19,11-20,,,,,,8.040
+BUF,Tage Thompson,C,1,,17-...,...-3,,,7,,,,8.040
+BUF,Alex Tuch,RW,1,,10-14,5-11,,,,,,,8.040
+BUF,Kyle Okposo ( TRADE ),RW,4,,,,,,8-...,...-x,,,2.010
+BUF,Erik Johnson ( TRADE ),D,3,,,,,,8-...,...-x,,,2.453
+BUF,Casey Mittelstadt ( TRADE ),C,3,,,,,,6-...,...-x,,,2.680
+BUF,Bowen Byram ( TRADE ),D,1,,,,,,6-...,...-x,,,-7.360
+BUF,Eric Robinson ( TRADE ),LW,4,,,6-...,...,...,...,...-x,,,-2.010
+CAR,Sebastian Aho,C,1,17-21,,,,,,,,,8.040
+CAR,Frederik Andersen,G,1,19-21,7-...,...,...,...,...-2,,,,10.470
+CAR,Jalen Chatfield,D,3,,,,,19-25,,12,,,2.453
+CAR,Jack Drury,C,4,,,,,,10-22,,,,2.010
+CAR,Jesper Fast,RW,3,,,,2-6,,21-30,,,,2.680
+CAR,Jake Guentzel,LW,1,,,,,,9-10,,,,8.040
+CAR,Pyotr Kochetkov,G,2,,,,13-25,,,,,,5.230
+CAR,Martin Necas,RW,1,,,,5-15,,,,,,8.040
+CAR,Stefan Noesen,RW,4,,,,5.000,,,,,,2.010
+CAR,Brett Pesce,D,2,21-...,...-7,,,8-10,,12,,,3.680
+CAR,Antti Raanta,G,3,,,,,,,,,,3.490
+CAR,Jordan Staal,C,2,,,,,,,12,,,4.020
+CAR,Andrei Svechnikov,LW,1,11-26,28,7-17,21-...,...-8,,5,,,8.040
+CAR,Teuvo Teravainen,LW,3,,,,,,16-21,12-14,,,2.680
+CAR,Evgeny Kuznetsov ( TRADE ),C,3,,,,,,8-...,...-x,,,-2.680
+CAR,Jake Guentzel ( TRADE ),LW,1,,,,,,7-...,...-x,,,-8.040
+CAR,Ty Smith ( TRADE ),D,3,,,,,,7-...,...-x,,,-2.450
+CAR,Michael Bunting ( TRADE ),LW,2,,,,,,7-...,...-x,,,4.020
+CAR,Vasily Ponomarev ( TRADE ),C,5,,,,,,7-...,...-x,,,1.608
+CBJ,Jake Bean,D,4,,,,,,,6-16,,,1.840
+CBJ,Nick Blankenburg,D,4,,,21-...,...-19,,,,,,1.840
+CBJ,Adam Boqvist,D,3,,,7-...,"...-4 , 27-30",,16-...,...-x,,,2.453
+CBJ,Yegor Chinakhov,RW,5,,,,,13,14-...,...-x,,,1.608
+CBJ,Justin Danforth,RW,5,,,,,,9-30,,,,1.608
+CBJ,Adam Fantilli,C,1,,,,30-...,...,...,...-x,,,8.040
+CBJ,Johnny Gaudreau,LW,1,,,,,,,4,,,8.040
+CBJ,Erik Gudbranson,D,2,,,5-8,,,,,,,3.680
+CBJ,Boone Jenner,LW,2,,,10-...,...-15,,,,,,4.020
+CBJ,Kent Johnson,LW,3,,,,,29-...,...,...-x,,,2.680
+CBJ,Sean Kuraly,C,4,,,27-...,...-13,,14-...,...-6,,,2.010
+CBJ,Patrik Laine,RW,1,21-...,...-9,"5-8 , 16-...",...-27,,,,,,8.040
+CBJ,Kirill Marchenko,RW,2,,,,,,12,,,,4.020
+CBJ,Elvis Merzlikins,G,1,16,,"7-10 , 30",4-5,,,1-13,,,10.470
+CBJ,Carson Meyer,RW,0,,,,,,,11-16,,,0.000
+CBJ,Alexander Nylander,LW,3,,,,,,26-28,9,,,2.680
+CBJ,Mathieu Olivier,LW,4,12,,,,,,,,,2.010
+CBJ,Jack Roslovic,C,2,,14-...,...-27,,,,,,,4.020
+CBJ,Damon Severson,D,2,,19-...,...-21,,,,,,,3.680
+CBJ,Cole Sillinger,C,3,,,1-8,,,,,,,2.680
+CBJ,Daniil Tarasov,G,2,16,,7,2.000,,,6-13,,,5.230
+CBJ,Alexandre Texier,C,5,,22-24,,,25-28,,,,,1.608
+CBJ,Dmitri Voronkov,RW,3,,,,,,,16,,,2.680
+CBJ,Zach Werenski,D,1,14-16,,29-...,...-23,,,,,,7.360
+CBJ,Andrew Peeke ( TRADE ),D,3,,,,,,8-...,...-x,,,2.453
+CBJ,Jack Roslovic ( TRADE ),C,2,,,,,,8-...,...-x,,,4.020
+CBJ,Alexander Nylander ( TRADE ),LW,3,,,,,22-...,...,...-x,,,-2.680
+CBJ,Emil Bemstrom ( TRADE ),RW,4,,,,,22-...,...,...-x,,,2.010
+CBJ,Eric Robinson ( TRADE ),LW,5,,,6-...,...,...,...,...-x,,,1.608
+CGY,Blake Coleman,RW,2,,,,,,,11-16,,,4.020
+CGY,Dillon Dube,C,4,,1,,,,,,,,2.010
+CGY,Walker Duehr,RW,3,,,7-11,,,,,,,2.680
+CGY,Dennis Gilbert,D,4,,,,6-18,,,,,,1.840
+CGY,A.J. Greer,LW,4,,,,27-...,...,...-14,,,,2.010
+CGY,Joel Hanley,D,3,,,,,,,4-x,,,2.453
+CGY,Jonathan Huberdeau,LW,1,,,,16.000,,,,,,8.040
+CGY,Andrei Kuzmenko,LW,2,,,,,24-27,12-14,,,,4.020
+CGY,Oliver Kylington,D,3,11-...,...,...,...-23,,28,9,,,2.453
+CGY,Andrew Mangiapane,LW,2,,,,,,"12 , 28-...",...-6,,,4.020
+CGY,Jacob Markstrom,G,1,,"10-11 , 27",5-16,16-20,,12-18,,,,10.470
+CGY,Jakob Pelletier,LW,3,11-...,...,...,...-7,15-22,,,,,2.680
+CGY,Martin Pospisil,C,5,,,,20-27,,,,,,1.608
+CGY,Adam Ruzicka,C,5,26-...,...-4,,,,,,,,1.608
+CGY,Chris Tanev,D,2,,,12-16,,,,,,,3.680
+CGY,Dan Vladar,G,2,,,,,,,,,,5.230
+CGY,Connor Zary,C,2,,22,,,,4-18,,,,4.020
+CGY,Noah Hanifin ( TRADE ),D,1,,,,,,6-...,...-x,,,7.360
+CGY,Daniil Miromanov ( TRADE ),D,3,,,,,,6-...,...-x,,,-2.450
+CGY,Chris Tanev ( TRADE ),D,2,,,,,28-...,...,...-x,,,3.680
+CGY,Elias Lindholm ( TRADE ),C,1,,,,31-...,...,...,...-x,,,8.040
+CGY,Andrei Kuzmenko ( TRADE ),LW,2,,,,31-...,...,...,...-x,,,-4.020
+CGY,Nikita Zadorov ( TRADE ),D,3,,30-...,...,...,...,...,...-x,,,2.453
+CHI,Joey Anderson,RW,5,,,19-...,...-7,,,,,,1.608
+CHI,Andreas Athanasiou,RW,1,,12-...,...,...,...,...-10,,,,8.040
+CHI,Anthony Beauvillier,LW,2,,,,4-...,...-17,,,,,4.020
+CHI,Connor Bedard,C,1,,,,7-...,...-13,,,,,8.040
+CHI,Collin Blackwell,LW,4,10-...,...,...-14,,,21-...,...-2,,,2.010
+CHI,Louis Crevier,D,4,,,,,21-23,,,,,1.840
+CHI,Ryan Donato,LW,2,,,9-10,19.000,,,,,,4.020
+CHI,MacKenzie Entwistle,RW,4,,,14-17,,,,,,,2.010
+CHI,Nick Foligno,LW,3,,,,7-19,,,,,,2.680
+CHI,Cole Guttman,C,5,,28-...,...-2,,,,,,,1.608
+CHI,Taylor Hall,LW,1,"14 , 24-30","12-16 , 22-...",...,...,...,...,...-x,,,8.040
+CHI,Reese Johnson,C,4,,,,,,15-...,...-x,,,2.010
+CHI,Tyler Johnson,C,2,,,23,2-27,,,,,,4.020
+CHI,Seth Jones,D,1,,,12-...,...-11,,,,,,7.360
+CHI,Philipp Kurashev,RW,2,10-21,,19,,,,,,,4.020
+CHI,Connor Murphy,D,2,,,,16-...,...,...,"...-10 , 18",,,3.680
+CHI,Taylor Raddysh,RW,3,,,31-...,...-7,,,,,,2.680
+CHI,Jarred Tinordi,D,3,,12-30,7-19,,9-13,,,,,2.453
+CHI,Alex Vlasic,D,4,30-...,...-4,17-23,,,,,,,1.840
+CHI,Nikita Zaitsev,D,4,,,29-31,17-...,...,"...-5 , 30-...","...-6 , 18",,,1.840
+CHI,Anthony Beauvillier ( TRADE ),LW,2,,,,,,7-...,...-x,,,4.020
+CHI,Rem Pitlick ( TRADE ),LW,4,,,,6-...,...,...,...-x,,,-2.010
+CHI,Anthony Beauvillier ( TRADE ),LW,2,,28-...,...,...,...,...,...-x,,,-4.020
+COL,Bowen Byram,D,3,,,,6-20,,,,,,2.453
+COL,Andrew Cogliano,LW,4,11,11-13,"5 , 19-21",,22,,,,,2.010
+COL,Ross Colton,C,3,,,29-31,,,,,,,2.680
+COL,Johnathan Drouin,LW,1,,,,,,13,,,,8.040
+COL,Pavel Francouz,G,2,,,,,,,,,,5.230
+COL,Samuel Girard,D,2,,,,,,,14-x,,,3.680
+COL,Jack Johnson,D,2,,,,24.000,,,,,,3.680
+COL,Joel Kiviranta,LW,5,,,11,,,28-30,,,,1.608
+COL,Gabriel Landeskog,LW,2,11-...,...,...,...,...,...,...-x,,,4.020
+COL,Artturi Lehkonen,LW,3,,15-...,...,...-20,,12-13,,,,2.680
+COL,Cale Makar,D,1,,,"3-5 , 16-19",,,,,,,7.360
+COL,Josh Manson,D,3,,13-18,,8-10,,,,,,2.453
+COL,Valeri Nichushkin,RW,2,,,5-7,13-15,,28-...,...-4,,,4.020
+COL,Logan O'Connor,RW,4,,22-24,,,13-20,6-...,...-x,,,2.010
+COL,Frederik Olofsson,C,4,,7,,,,,,,,2.010
+COL,Zach Parise,LW,0,,,,,,8-13,,,,0.000
+COL,Mikko Rantanen,RW,1,,,,,,,7-9,,,8.040
+COL,Yakov Trenin,C,3,,,,,,,4,,,2.680
+COL,Chris Wagner,RW,0,,,,,,8,,,,0.000
+COL,Miles Wood,RW,3,,,,6-15,,,7-13,,,2.680
+COL,Brandon Duhaime ( TRADE ),LW,4,,,,,,7-...,...-x,,,-2.010
+COL,Yakov Trenin ( TRADE ),C,3,,,,,,7-...,...-x,,,-2.680
+COL,Casey Mittelstadt ( TRADE ),C,2,,,,,,6-...,...-x,,,-4.020
+COL,Bowen Byram ( TRADE ),D,3,,,,,,6-...,...-x,,,2.453
+COL,Sean Walker ( TRADE ),D,3,,,,,,6-...,...-x,,,-2.450
+COL,Ryan Johansen ( TRADE ),C,2,,,,,,6-...,...-x,,,4.020
+COL,Kurtis MacDermid ( TRADE ),RW,5,,,,,,1-...,...-x,,,1.608
+COL,Tomas Tatar ( TRADE ),LW,2,,,15-...,...,...,...,...-x,,,4.020
+DAL,Evgenii Dadonov,RW,3,,,,,13-...,...,...-13,,,2.680
+DAL,Matt Duchene,C,2,,6,,,19,,,,,4.020
+DAL,Radek Faksa,C,4,,1-6,,,,,,,,2.010
+DAL,Jani Hakanpaa,D,2,,,,,19-26,20-...,...-x,,,3.680
+DAL,Thomas Harley,D,1,,14-20,,,,,,,,7.360
+DAL,Miro Heiskanen,D,1,,,,6-23,,,,,,7.360
+DAL,Roope Hintz,C,1,12,,9,,,,,,,8.040
+DAL,Nils Lundkvist,D,3,,,,,17-27,,,,,2.453
+DAL,Mason Marchment,LW,2,,,,20.000,,,,,,4.020
+DAL,Jake Oettinger,G,1,,,16-...,...-10,,,,,,10.470
+DAL,Tyler Seguin,RW,2,,,,,24-...,...-16,6,,,4.020
+DAL,Craig Smith,RW,4,,22-24,,23.000,,,,,,2.010
+DAL,Scott Wedgewood,G,2,,,,,,,,,,5.230
+DAL,Chris Tanev ( TRADE ),D,2,,,,,28-...,...,...-x,,,-3.680
+DET,Ben Chiarot,D,2,,,,21-31,,,,,,3.680
+DET,J.T. Compher,C,2,,,7-14,,,,,,,4.020
+DET,Andrew Copp,C,3,,,,4.000,,,11-13,,,2.680
+DET,Austin Czarnik,C,5,,9-16,,,,28,,,,1.608
+DET,Robby Fabbri,LW,5,14-...,"...-4 , 9",,,,,,,,1.608
+DET,Christian Fischer,RW,4,,4,27-29,,,,,,,2.010
+DET,Justin Holl,D,3,,30,,,,,,,,2.453
+DET,Ville Husso,G,1,,,20-...,"...-23 , 31",15-...,...,...-x,,,10.470
+DET,Patrick Kane,LW,2,,,,17-31,,28,,,,4.020
+DET,Klim Kostin,LW,4,21-24,,"9-14 , 20-...",...-13,,,,,,2.010
+DET,Dylan Larkin,C,1,,,11-16,,,6-19,,,,8.040
+DET,Alex Lyon,G,3,,,,,,,,,,3.490
+DET,Olli Maatta,D,3,,,23-27,,,,,,,2.453
+DET,Jeff Petry,D,2,22-26,,27,,,,,,,3.680
+DET,Michael Rasmussen,LW,3,,,,,,,5-x,,,2.680
+DET,Joe Veleno,C,4,,,27-29,,,,,,,2.010
+DET,Jake Walman,D,1,,24-26,,13-17,,19-30,,,,7.360
+DET,Klim Kostin ( TRADE ),LW,4,,,,,,8-...,...-x,,,2.010
+EDM,Connor Brown,RW,3,,4-15,,,,,,,,2.680
+EDM,Cam Carrick,C,4,,,,,,,12,,,2.010
+EDM,Cody Ceci,D,2,,,,,,30,,,,3.680
+EDM,Mattias Ekholm,D,2,11,,,,,13,,,,3.680
+EDM,Sam Gagner,RW,4,,,22-...,...-2,,,,,,2.010
+EDM,Dylan Holloway,C,5,,15-...,...,...-2,17,,,,,1.608
+EDM,Zach Hyman,RW,2,,28,,,,,,,,4.020
+EDM,Mattias Janmark,LW,4,29-...,...-20,,,,,,,,2.010
+EDM,Evander Kane,LW,1,,,30,,,,15-x,,,8.040
+EDM,Connor McDavid,C,1,24-26,,,,,,10-13,,,8.040
+EDM,Ryan McLeod,C,2,,,,13.000,,,,,,4.020
+EDM,Markus Niemelainen,D,4,11,,,,,,,,,1.840
+EDM,Ryan Nugent-Hopkins,LW,2,,,,,21,,,,,4.020
+EDM,Troy Stecher ( TRADE ),D,4,,,,,,7-...,...-x,,,-1.840
+EDM,Adam Henrique ( TRADE ),C,3,,,,,,6-...,...-x,,,-2.680
+EDM,Sam Carrick ( TRADE ),C,4,,,,,,6-...,...-x,,,-2.010
+FLA,Aleksander Barkov,C,1,24,20-22,,17-22,,21-24,,,,8.040
+FLA,Sam Bennett,C,2,12-28,2-10,,,,14,,,,4.020
+FLA,Nick Cousins,LW,4,,,,4-27,,,,,,2.010
+FLA,Aaron Ekblad,D,1,12-...,...-16,16,,17,12-26,4-x,,,7.360
+FLA,Oliver Ekman-Larsson,D,3,,,,,,,16,,,2.453
+FLA,Gustav Forsling,D,1,,,,,,23-24,,,,7.360
+FLA,Jonah Gadjovich,LW,5,16-...,...-16,"2 , 14-27",,29-...,"...-2 , 23-30",,,,1.608
+FLA,Dmitry Kulikov,D,2,,,,15.000,,,,,,3.680
+FLA,William Lockwood,RW,5,,,,27-...,...-17,,,,,1.608
+FLA,Steven Lorentz,C,5,,,,,,,6,,,1.608
+FLA,Anton Lundell,C,3,,,14-21,,,,,,,2.680
+FLA,Josh Mahura,D,4,,17-...,...-2,,,,,,,1.840
+FLA,Brandon Montour,D,2,12-...,...-16,,,,,,,,3.680
+FLA,Evan Rodrigues,RW,2,,,,,,12-14,,,,4.020
+FLA,Kevin Stenlund,C,4,,,,,24,,,,,2.010
+FLA,Anthony Stolarz,G,2,,,,,,,,,,5.230
+FLA,Matthew Tkachuk,LW,2,,,,,24,,2,,,4.020
+FLA,Carter Verhaeghe,LW,1,,,,,,,2-13,,,8.040
+FLA,Kyle Okposo ( TRADE ),RW,4,,,,,,8-...,...-x,,,-2.010
+FLA,Magnus Hellberg ( TRADE ),G,3,,,,,,,,,,-3.490
+FLA,Vladimir Tarasenko ( TRADE ),RW,2,,,,,,6-...,...-x,,,-4.020
+LA,Mikey Anderson,D,1,,,,,24-...,...-9,,,,7.360
+LA,Viktor Arvidsson,RW,3,11-...,...,...,...,"...-13 , 22-...",...-19,,,,2.680
+LA,Tobias Bjornfot,D,3,,24-29,,,,,,,,2.453
+LA,Quinton Byfield,LW,2,,,,26-28,,,,,,4.020
+LA,Pheonix Copley,G,2,,,,,,,,,,5.230
+LA,Phillip Danault,C,3,,,,,,30-...,...-4,,,2.680
+LA,Vladislav Gavrikov,D,2,,,13-23,,,,,,,3.680
+LA,Carl Grundstrom,LW,4,,,,,15-...,...,...-x,,,2.010
+LA,Arthur Kaliyev,RW,4,,,13,,,,,,,2.010
+LA,Adrian Kempe,LW,1,,,,,27-...,...-7,,,,8.040
+LA,Anze Kopitar,C,1,,,,,,,13,,,8.040
+LA,Blake Lizotte,C,4,,20-...,...-5,16-...,...-20,,,,,2.010
+LA,Alex Turcotte,C,5,,,,,,20-...,...-15,,,1.608
+MIN,Zach Bogosian,D,3,,,3-8,,23-27,,4-6,,,2.453
+MIN,Matt Boldy,RW,1,17-29,,,,,,,,,8.040
+MIN,Jonas Brodin,D,1,,,10-...,...-13,7,20-23,,,,7.360
+MIN,Connor Dewar,C,4,,,,21-...,...-9,,,,,2.010
+MIN,Joel Eriksson Ek,C,1,,,,,,14-23,,,,8.040
+MIN,Marc-Andre Fleury,G,2,,,,,,,,,,5.230
+MIN,Marcus Foligno,LW,3,,,,"2-6 , 27",12-...,"...-7 , 28-...",...-x,,,2.680
+MIN,Frederick Gaudreau,RW,3,26-...,...-18,,19-21,,,,,,2.680
+MIN,Alex Goligoski,D,4,17-...,...-19,,,,,,,,1.840
+MIN,Filip Gustavsson,G,1,,,31-...,...-12,,,,,,10.470
+MIN,Ryan Hartman,C,3,,18,21-23,,,,,,,2.680
+MIN,Marcus Johansson,LW,2,,,,,,3-10,,,,4.020
+MIN,Kirill Kaprizov,LW,1,,,31-...,...-12,,,,,,8.040
+MIN,Vinni Lettieri,C,5,,,31-...,...-27,,,,,,1.608
+MIN,Patrick Maroon,LW,4,,,,,7-...,...-7,,,,2.010
+MIN,Jacob Middleton,D,2,,,,,,7-8,,,,3.680
+MIN,Adam Raska,LW,0,,,,23-27,,,,,,0.000
+MIN,Jared Spurgeon,D,1,12-...,...-9,14-27,4-...,...,...,...-x,,,7.360
+MIN,Mats Zuccarello,RW,2,,,18-...,...-4,,,,,,4.020
+MIN,Justin Brazeau ( TRADE ),RW,4,,,,,,6-...,...-x,,,-2.010
+MIN,Gustav Nyquist ( TRADE ),RW,3,,,,,,1-...,...-x,,,-2.680
+MIN,Daemon Hunt ( TRADE ),D,4,,30-...,...,...,...,...,...-x,,,1.840
+MTL,Josh Anderson,RW,3,,,,13-18,,,,,,2.680
+MTL,Kirby Dach,C,3,17-...,...,...,...,...,...,...-x,,,2.680
+MTL,Christian Dvorak,C,4,11-...,...-2,31-...,...,...,...,...-7,,,2.010
+MTL,Kaiden Guhle,D,2,21-26,,,,,,6-x,,,3.680
+MTL,Jordan Harris,D,3,,"14-16 , 22-...",...-22,,13-17,,,,,2.453
+MTL,Rafael Harvey-Pinard,LW,4,,"4-9 , 16-...",...,...-10,11-...,...-2,,,,2.010
+MTL,Alex Newhook,LW,2,,,2-...,...,...-6,,,,,4.020
+MTL,Tanner Pearson,LW,0,,,10-...,...-20,,,,,,0.000
+MTL,Joshua Roy,RW,5,,,,,,21-...,...-x,,,1.608
+MTL,David Savard,D,1,24-...,...,...-9,,,,,,,7.360
+MTL,Jayden Struble,D,4,,,,,24-...,...-2,,,,1.840
+MTL,Colin White,C,0,,,,,,5-12,,,,0.000
+MTL,Chris Wideman,D,4,11-...,...,...,...,...,...,...-x,,,1.840
+MTL,Arber Xhekaj,D,3,,18-...,...-2,,,,6-x,,,2.453
+MTL,Jake Allen ( TRADE ),G,2,,,,,,,,,,5.230
+MTL,Sean Monahan ( TRADE ),C,2,,,,,2-...,...,...-x,,,4.020
+NJ,Nathan Bastian,RW,4,,,,,24-...,...,...-x,,,2.010
+NJ,Nolan Foote,LW,5,,,,,,11-...,...-7,,,1.608
+NJ,Dougie Hamilton,D,2,,30-...,...,...,...,...,...-x,,,3.680
+NJ,Erik Haula,LW,2,20,28-...,"...-1 , 10",,,,,,,4.020
+NJ,Nico Hischier,C,1,29-...,...-24,,,,,,,,8.040
+NJ,Jack Hughes,C,2,,5-16,,6-...,...-6,,9-x,,,4.020
+NJ,Kaapo Kahkonen,G,3,,,,,,,,,,3.490
+NJ,Curtis Lazar,LW,4,,25,27-30,,,24,7-x,,,2.010
+NJ,Kurtis MacDermid,RW,5,,,,,,24-...,...-2,,,1.608
+NJ,John Marino,D,1,,,,,20,"14-16 , 19-21",6-7,,,7.360
+NJ,Timo Meier,LW,1,,16-30,,3-15,,,,,,8.040
+NJ,Colin Miller,D,3,20-...,...-10,,22.000,,,,,,2.453
+NJ,Tomas Nosek,C,4,16-...,"...-7 , 22-...",...,...-27,,,11-13,,,2.010
+NJ,Ondrej Palat,LW,3,,,,3-22,,5,,,,2.680
+NJ,Jonas Siegenthaler,D,1,,,,11-...,...-17,14-29,,,,7.360
+NJ,Brendan Smith,D,3,,,,17-...,...-12,,,,,2.453
+NJ,Tyler Toffoli,RW,2,,,,,6,,,,,4.020
+NJ,Vitek Vanecek,G,1,,,17,,12-...,...-7,,,,10.470
+NJ,Tyler Toffoli ( TRADE ),RW,2,,,,,,8-...,...-x,,,4.020
+NJ,Jake Allen ( TRADE ),G,2,,,,,,,,,,-5.230
+NJ,Colin Miller ( TRADE ),D,3,,,,,,8-...,...-x,,,2.453
+NJ,Kaapo Kahkonen ( TRADE ),G,3,,,,,,,,,,-3.490
+NJ,Vitek Vanecek ( TRADE ),G,1,,,,,,8-...,...-x,,,10.470
+NJ,Kurtis MacDermid ( TRADE ),RW,5,,,,,,1-...,...-x,,,-1.610
+NSH,Tyson Barrie,D,3,,,27-...,...-18,,,,,,2.453
+NSH,Alexandre Carrier,D,3,,,2-7,31.000,,26-30,,,,2.453
+NSH,Dante Fabbro,D,4,,,,,,13-28,,,,1.840
+NSH,Cody Glass,C,3,21-...,"...-9 , 22-...",...-7,,,,,,,2.680
+NSH,Kevin Lankinen,G,2,,,,,,,,,,5.230
+NSH,Jeremy Lauzon,D,3,,,,,,19-23,,,,2.453
+NSH,Ryan McDonagh,D,1,,4-20,,,,,,,,7.360
+NSH,Thomas Novak,C,2,,14-...,...-5,,,,,,,4.020
+NSH,Luke Schenn,D,2,12-...,...-24,,,,,,,,3.680
+NSH,Kiefer Sherwood,RW,2,,,15-16,,,,,,,4.020
+NSH,Cole Smith,LW,4,,,5,,,,,,,2.010
+NSH,Spencer Stastney,D,4,,,,,,16-26,,,,1.840
+NSH,Jason Zucker ( TRADE ),LW,3,,,,,,8-...,...-x,,,-2.680
+NSH,Denis Gurianov ( TRADE ),RW,5,,,,,,8-...,...-x,,,1.608
+NSH,Anthony Beauvillier ( TRADE ),RW,3,,,,,,7-...,...-x,,,-2.680
+NSH,Yakov Trenin ( TRADE ),LW,3,,,,,,7-...,...-x,,,2.680
+NYI,Sebastian Aho,D,4,,25-...,...-13,,,,,,,1.840
+NYI,Mathew Barzal,C,1,,,2,,,,,,,8.040
+NYI,Robert Bortuzzo,D,4,,,,4-...,...,...-14,,,,1.840
+NYI,Casey Cizikas,C,4,,,29,11-...,"...-5 , 22",,,,,2.010
+NYI,Noah Dobson,D,1,,,,,,,13-x,,,7.360
+NYI,Pierre Engvall,LW,2,,,,16-23,,,,,,4.020
+NYI,Hudson Fasching,LW,5,,,,27-...,"...-13 , 20-...",...-2,,,,1.608
+NYI,Julien Gauthier,RW,4,,,20,,,,,,,2.010
+NYI,Bo Horvat,RW,1,,7,,,,,,,,8.040
+NYI,Matt Martin,LW,3,,16-...,...-19,25.000,,11,,,,2.680
+NYI,Scott Mayfield,D,4,17-30,,13-29,,24-...,...,...-x,,,1.840
+NYI,Adam Pelech,D,3,,"4 , 9-11 , 25-...",...,"...-6 , 27",,,,,,2.453
+NYI,Ryan Pulock,D,2,,,9-...,...-27,,,,,,3.680
+NYI,Alexander Romanov,D,1,,,,,10,,,,,7.360
+NYI,Semyon Varlamov,G,2,,,,,,,,,,5.230
+NYI,Robert Bortuzzo ( TRADE ),D,4,,,8-...,...,...,...,...-x,,,-1.840
+NYR,Nick Bonino,C,4,,,15,,,,,,,2.010
+NYR,Filip Chytil,C,3,,4-...,...,...,...,...,...-x,,,2.680
+NYR,Adam Fox,D,1,,4-27,,,,,,,,7.360
+NYR,Barclay Goodrow,RW,3,,,9,,,,,,,2.680
+NYR,Erik Gustafsson,D,3,,,,,,26-...,...-1,,,2.453
+NYR,Kaapo Kakko,RW,1,,29-...,...,...-13,,,,,,8.040
+NYR,Ryan Lindgren,D,1,14,,,27.000,,19-26,,,,7.360
+NYR,Tyler Pitlick,RW,4,,,,4-18,,,,,,2.010
+NYR,Johnathan Quick,G,2,,9,,,,,,,,5.230
+NYR,Igor Shesterkin,G,1,,4-12,,,,,,,,10.470
+NYR,Joacob Trouba,D,2,,,,,,9-28,,,,3.680
+NYR,Blake Wheeler,RW,2,,,,,18-...,...,...-x,,,4.020
+NYR,Mika Zibanejad,C,1,,,,11.000,,,,,,8.040
+NYR,Chad Ruhwhedel ( TRADE ),D,4,,,,,,8-...,...-x,,,-1.840
+NYR,Jack Roslovic ( TRADE ),RW,3,,,,,,8-...,...-x,,,-2.680
+NYR,Alexander Wennberg ( TRADE ),C,4,,,,,,6-...,...-x,,,-2.010
+OTT,Erik Brannstrom,D,3,28-...,...-9,,,,,,,,2.453
+OTT,Thomas Chabot,D,1,28-...,...-27,5-29,,,"7-16 , 28-...",...-4,,,7.360
+OTT,Rourke Chartier,C,0,,,17-...,...-11,,12-...,...-2,,,0.000
+OTT,Angus Crookshank,LW,5,,,,,,,4-x,,,1.608
+OTT,Anton Forsberg,G,2,,,,,,2,,,,5.230
+OTT,Ridly Greig,C,4,,4-...,...-2,,,,,,,2.010
+OTT,Travis Hamonic,D,3,,,,23-31,,1-17,4-x,,,2.453
+OTT,Matthew Highmore,LW,0,,,,,,7-...,...-13,,,0.000
+OTT,Bokondji Imama,LW,0,,,,,,,16,,,0.000
+OTT,Mathieu Joseph,LW,2,,,17-...,...-6,,,,,,4.020
+OTT,Mark Kastelic,C,5,,4-...,...-12,,,,15-x,,,1.608
+OTT,Joonas Korpisalo,G,1,,18-24,,,,2-6,,,,10.470
+OTT,Dominik Kubalik,LW,3,,,,21-27,,,7-9,,,2.680
+OTT,Zack MacEwen,RW,4,11,,,4.000,,6-...,...-6,,,2.010
+OTT,Josh Norris,C,2,11-15,,,11-18,,1-...,...-x,,,4.020
+OTT,Jake Sanderson,D,2,,,,,10-15,,,,,3.680
+OTT,Tim Stutzle,C,1,,,,,,,6-x,,,8.040
+OTT,Brady Tkachuk,LW,1,,,,,,2,,,,8.040
+OTT,Artem Zub,D,1,21-...,...-8,,9,"13-15 , 24-27",,,,,7.360
+OTT,Vladimir Tarasenko ( TRADE ),RW,3,,,,,,6-...,...-x,,,2.680
+PHI,Noah Cates,LW,3,,28-...,...,...-13,,,,,,2.680
+PHI,Sean Couturier,C,1,,3-4,,13-15,,,5-6,,,8.040
+PHI,Jamie Drysdale,D,2,,,,13-15,27-...,...-30,,,,3.680
+PHI,Tyson Foerster,RW,2,,,,,12-21,,,,,4.020
+PHI,Carter Hart,G,1,,3-11,"14 , 19",,,,,,,10.470
+PHI,Ryan Johansen,C,0,,,,,,7-...,...-x,,,0.000
+PHI,Travis Konecny,RW,1,,,,,24-...,...-4,,,,8.040
+PHI,Ryan Poehling,C,4,,,7-9,,,,,,,2.010
+PHI,Rasmus Ristolainen,D,3,12-...,...-24,,,"8 , 12-...",...,...-x,,,2.453
+PHI,Felix Sandstrom,G,0,,4-18,,,,,,,,0.000
+PHI,Travis Sanheim,D,1,,,16,,,,,,,7.360
+PHI,Nick Seeler,D,2,,,,,,7-28,,,,3.680
+PHI,Marc Staal,D,3,21-...,...-15,,,,,,,,2.453
+PHI,Owen Tippett,LW,2,,,,21-27,,,,,,4.020
+PHI,Egor Zamula,D,4,,,,27,,9,,,,1.840
+PHI,Erik Johnson ( TRADE ),D,3,,,,,,8-...,...-x,,,-2.450
+PHI,Denis Gurianov ( TRADE ),RW,4,,,,,,8-...,...-x,,,-2.010
+PHI,Sean Walker ( TRADE ),D,1,,,,,,6-...,...-x,,,7.360
+PHI,Jamie Drysdale ( TRADE ),D,2,,,,8-...,...,...,...-x,,,-3.680
+PIT,Noel Acciari,RW,3,,,2-16,13,9-20,"5 , 26-...",...-x,,,2.680
+PIT,Emil Bemstrom,RW,3,,,,,,,17,,,2.680
+PIT,Jeff Carter,C,4,,14-18,,,,19-26,,,,2.010
+PIT,Ryan Graves,D,2,,,,,,,1-x,,,3.680
+PIT,Jake Guentzel,LW,1,,,,,15-...,...-7,,,,8.040
+PIT,Jansen Harkins,C,5,,,,,14-15,"5 , 9-...",...-13,,,1.608
+PIT,Vinnie Hinostroza,RW,4,,19,,,,,,,,2.010
+PIT,Tristan Jarry,G,1,,9,,,,,1-2,,,10.470
+PIT,Pierre-Olivier Joseph,D,3,,18-...,...-8,,,,,,,2.453
+PIT,John Ludvig,D,4,26-...,...-19,,2-27,,,1-6,,,1.840
+PIT,Alex Nedeljkovic,G,2,,9,,,,,,,,5.230
+PIT,Matt Nieto,LW,4,,,2-...,...,...,...,...-x,,,2.010
+PIT,Drew O'Connor,LW,3,,,,,,7-10,,,,2.680
+PIT,Rickard Rakell,RW,2,,22-...,...-16,,,,,,,4.020
+PIT,Chad Ruhwedel,D,3,,22-...,...-13,,,,,,,2.453
+PIT,Bryan Rust,RW,1,,22-25,8-31,,27-...,...-9,,,,8.040
+PIT,Reilly Smith,LW,2,,,,13-27,,,,,,4.020
+PIT,Chad Ruhwedel ( TRADE ),D,3,,,,,,8-...,...-x,,,2.453
+PIT,Magnus Hellburg ( TRADE ),G,3,,,,,,,,,,3.490
+PIT,Jake Guentzel ( TRADE ),LW,1,,,,,,7-...,...-x,,,8.040
+PIT,Michael Bunting ( TRADE ),LW,1,,,,,,7-...,...-x,,,-8.040
+PIT,Vasily Ponomarev ( TRADE ),C,3,,,,,,7-...,...-x,,,-2.680
+PIT,Ville Koivunen ( TRADE ),C,5,,,,,,7-...,...-x,,,-1.610
+PIT,Emil Bemstrom ( TRADE ),RW,3,,,,,22-...,...,...-x,,,-2.680
+SEA,Pierre-Edouard Bellemare,C,5,,,20-...,...,...-12,,,,,1.608
+SEA,Matty Beniers,C,1,,,,15-24,,,,,,8.040
+SEA,Andre Burakovsky,RW,3,24-...,...,"...-4 , 9-27",15-16,29-...,...-2,,,,2.680
+SEA,Vince Dunn,D,1,,,,15-21,,5-30,5-x,,,7.360
+SEA,Jordan Eberle,RW,1,,9-13,16,,,,,,,8.040
+SEA,Ryker Evans,D,3,,,,,,26,,,,2.453
+SEA,Philipp Grubauer,G,2,,,,,,,,,,5.230
+SEA,Jared McCann,LW,3,,,20,,,,9,,,2.680
+SEA,Justin Schultz,D,4,,,10-18,,,,,,,1.840
+SEA,Jaden Schwartz,LW,1,,30-...,...,...-4,,12-18,,,,8.040
+SEA,Brandon Tanev,LW,4,12-...,"...-11 , 28-30",,,,,,,,2.010
+SEA,Alexander Wennberg ( TRADE ),C,4,,,,,,6-...,...-x,,,2.010
+SEA,Tomas Tatar ( TRADE ),LW,1,,,15-...,...,...,...,...-x,,,-8.040
+SJ,Calen Addison,D,4,,,19-23,,,,,,,1.840
+SJ,Alexander Barabanov,RW,1,26-...,...,"...-1 , 23",,,"2-3 , 28-...",...-x,,,8.040
+SJ,Matt Benning,D,1,27,2-22,5-...,...,...,...,...-x,,,7.360
+SJ,Mackenzie Blackwood,G,1,,,27-28,,29-...,...-19,15-x,,,10.470
+SJ,Kyle Burroughs,D,3,,,,4-6,,,,,,2.453
+SJ,Ryan Carpenter,RW,0,,,5-27,,,,,,,0.000
+SJ,Logan Couture,C,1,12-...,...,...,...-16,14-...,...,...-x,,,8.040
+SJ,Anthony Duclair,LW,1,,10-14,,,,,,,,8.040
+SJ,William Eklund,LW,2,,,10,,,3,,,,4.020
+SJ,Ty Emberson,D,4,,,3-28,"11-23 , 31",,2-...,...-x,,,1.840
+SJ,Mario Ferraro,D,1,,,,23-31,,,,,,7.360
+SJ,Mikael Granlund,C,3,14-27,,,20-31,,,,,,2.680
+SJ,Tomas Hertl,C,2,,27,,30-...,...,...-7,,,,4.020
+SJ,Mike Hoffman,RW,2,,,,,,12-26,15-x,,,4.020
+SJ,Kaapo Kahkonen,G,2,,,,,,,,,,5.230
+SJ,Luke Kunin,RW,4,,,1-10,,,,,,,2.010
+SJ,Kevin Lebanc,RW,3,,22-24,,,,,15-x,,,2.680
+SJ,Oskar Lindblom,LW,3,,14-...,...-17,,,,,,,2.680
+SJ,Jacob MacDonald,D,0,12-29,9-16,27-...,...-27,,14,13-x,,,0.000
+SJ,Nikita Okhotiuk,D,3,12-29,,,,,,,,,2.453
+SJ,Jan Rutta,D,2,,24-...,"...-1 , 19",,,9-17,15-x,,,3.680
+SJ,Radim Simek,D,0,12-17,,,,,,,,,0.000
+SJ,Givani Smith,LW,4,,,23-...,...,...-19,,,,,2.010
+SJ,Nico Sturm,C,4,,,"3 , 15-...",...-16,,,,,,2.010
+SJ,Henry Thrun,D,0,,,,27-...,...-17,,,,,0.000
+SJ,Vitek Vanecek,G,2,,,,,,9-19,15-x,,,5.230
+SJ,Marc-Edouard Vlasic,D,2,17,,,,24-29,,,,,3.680
+SJ,Filip Zadina,RW,5,,25-...,...-3,,,,9-x,,,1.608
+SJ,Klim Kostin ( TRADE ),LW,4,,,,,,8-...,...-x,,,-2.010
+SJ,Nikita Okhotiuk ( TRADE ),D,3,,,,,,8-...,...-x,,,2.453
+SJ,Devin Cooley ( TRADE ),G,3,,,,,,,,,,-3.490
+SJ,Tomas Hertl ( TRADE ),C,2,,,,,,8-...,...-x,,,4.020
+SJ,Kaapo Kahkonen ( TRADE ),G,2,,,,,,8-...,...-x,,,5.230
+SJ,Vitek Vanecek ( TRADE ),G,2,,,,,,8-...,...-x,,,-5.230
+SJ,Anthony Duclair ( TRADE ),LW,1,,,,,,7-...,...-x,,,8.040
+SJ,Jack Thompson ( TRADE ),D,3,,,,,,7-...,...-x,,,-2.450
+SJ,Jack Studnicka ( TRADE ),C,5,,,15-...,...,...,...,...-x,,,-1.610
+SJ,Calen Addison ( TRADE ),D,4,,8-...,...,...,...,...,...-x,,,-1.840
+STL,Pavel Buchnevich,LW,1,19-21,,,,,,,,,8.040
+STL,Justin Faulk,D,2,,,30-...,"...-11 , 24-...",...-24,,7-x,,,3.680
+STL,Kesperi Kapanen,RW,3,,,,18-30,,,,,,2.680
+STL,Torey Krug,D,2,,,,,,21,12-x,,,3.680
+STL,Jake Neighbours,LW,2,,,,,,,7-x,,,4.020
+STL,Scott Perunovich,D,4,,,,30-...,...-19,,,,,1.840
+STL,Oskar Sundqvist,C,4,,,,,,28-...,...-x,,,2.010
+STL,Robert Bortuzzo ( TRADE ),D,3,,,8-...,...,...,...,...-x,,,2.453
+TB,Logan Brown,C,0,10-...,...,...,...,...,...,...-x,,,0.000
+TB,Erik Cernak,D,1,,14,,"2-6 , 13-27",22,,,,,7.360
+TB,Anthony Cirelli,C,2,,18,,,,,6,,,4.020
+TB,Anthony Duclair,LW,2,,,,,,,11,,,4.020
+TB,Haydn Fleury,D,3,,,,2-27,24-27,16-27,9-x,,,2.453
+TB,Luke Glendening,C,4,,,,,,,17,,,2.010
+TB,Victor Hedman,D,1,,,12-14,,,24,17,,,7.360
+TB,Tanner Jeannot,LW,3,,,,9-...,"...-10 , 15-...",...-16,4-6,,,2.680
+TB,Jonas Johansson,G,2,,,,,,,,,,5.230
+TB,Nikita Kucherov,RW,1,,11,,,,,,,,8.040
+TB,Tyler Motte,LW,4,14-...,...-4,,,,,13-x,,,2.010
+TB,Brayden Point,C,1,,,,,,24,,,,8.040
+TB,Mikhail Sergachev,D,2,,,21-...,...-27,8-...,...,...-x,,,3.680
+TB,Conor Sheary,RW,3,,9-...,"...-12 , 31",,,,,,,2.680
+TB,Steven Stamkos,RW,2,15-17,,9,,,,,,,4.020
+TB,Andrei Vasilevskiy,G,1,10-...,...-22,,,,,,,,10.470
+TB,Austin Watson,C,0,,,,23-...,...-7,,,,,0.000
+TB,Matt Dumba ( TRADE ),D,2,,,,,,8-...,...-x,,,-3.680
+TB,Anthony Duclair ( TRADE ),LW,2,,,,,,7-...,...-x,,,-4.020
+TOR,Tyler Bertuzzi,LW,2,,,,,,23,,,,4.020
+TOR,T.J. Brodie,D,1,,,16,,,,,,,7.360
+TOR,Max Domi,C,3,,,,,,,16-x,,,2.680
+TOR,Joel Edmundson,D,3,,,,,,26-...,"...-9 , 13",,,2.453
+TOR,Mark Giordano,D,3,,30-...,...-27,,10,2-26,,,,2.453
+TOR,Noah Gregor,LW,5,,,,9,,,,,,1.608
+TOR,Calle Jarnkrok,RW,3,,,,27-...,...-29,16-...,...-x,,,2.680
+TOR,Martin Jones,G,0,,,,,13-15,,,,,0.000
+TOR,David Kampf,C,4,,,,,5-10,,,,,2.010
+TOR,John Klingberg,D,3,,"10 , 17-...",...,...,...,...,...-x,,,2.453
+TOR,Matthew Knies,LW,1,,,12-14,,,,,,,8.040
+TOR,William Lagesson,D,0,,,7-9,,19-21,,,,,0.000
+TOR,Timothy Liljegren,D,2,,4-...,...-14,,27-29,28-...,...-11,,,3.680
+TOR,Ilya Lyubushkin,D,2,,,,,,19-23,,,,3.680
+TOR,Mitch Marner,RW,1,,,,,13,9-...,...-3,,,8.040
+TOR,Auston Matthews,C,1,,,16,,,,,,,8.040
+TOR,Jake McCabe,D,2,28-...,...-8,,,,6,,,,3.680
+TOR,Bobby McMann,LW,4,,,,27,,,16-x,,,2.010
+TOR,Matt Murray,G,3,,,,,,,,,,3.490
+TOR,Ryan Reaves,RW,4,,,16-...,...-21,,20,,,,2.010
+TOR,Morgan Rielly,D,1,,,,,,26-...,...-1,,,7.360
+TOR,Ilya Samsonov,G,1,,,2-7,,,24-26,,,,10.470
+TOR,John Tavares,C,2,,,,,13-17,,,,,4.020
+TOR,Conor Timmins,D,4,11-...,...-19,,,10-...,...-14,,,,1.840
+TOR,Joseph Woll,G,2,,,,,,,,,,5.230
+TOR,Connor Dewar ( TRADE ),C,4,,,,,,8-...,...-x,,,-2.010
+TOR,Joel Edmundson ( TRADE ),D,3,,,,,,7-...,...-x,,,-2.450
+TOR,Ilya Lybushkin ( TRADE ),D,2,,,,,29-...,...,...-x,,,-3.680
+UTAH,Nick Bjugstad,RW,4,,,,,,,9-x,,,2.010
+UTAH,Travis Boyd,C,5,,,2-...,...,...,...,...-x,,,1.608
+UTAH,Josh Brown,D,4,,,,,,24,,,,1.840
+UTAH,Lawson Crouse,LW,2,27,,,,,,,,,4.020
+UTAH,Travis Dermott,D,4,27-30,9-...,...-4,27,,8-10,9-x,,,1.840
+UTAH,Matt Dumba,D,2,,25,,24-27,,,,,,3.680
+UTAH,Sean Durzi,D,1,,,"7 , 11-19",,,,,,,7.360
+UTAH,Barrett Hayton,C,2,,18-...,...,...-27,,12-...,...-x,,,4.020
+UTAH,Connor Ingram,G,2,,,,,,,,,,5.230
+UTAH,Clayton Keller,LW,1,,,,,27-...,...-3,,,,8.040
+UTAH,Vladislav Kolyachonok,D,5,,28-...,...,...-27,,,,,,1.472
+UTAH,Jack McBain,C,4,,11-...,...-12,,,,,,,2.010
+UTAH,J.J. Moser,D,2,,,27-29,,,,,,,3.680
+UTAH,Liam O'Brien,LW,4,,,,,14-21,,,,,2.010
+UTAH,Nick Schmaltz,C,1,,,,18-22,,,,,,8.040
+UTAH,Troy Stecher,D,3,,,,22-...,...-25,,,,,2.453
+UTAH,Juuso Valimaki,D,1,,16-28,,,,,,,,7.360
+UTAH,Jason Zucker,RW,1,24-...,...-7,,,,,,,,8.040
+UTAH,Jason Zucker ( TRADE ),RW,1,,,,,,8-...,...-x,,,8.040
+UTAH,Matt Dumba ( TRADE ),D,2,,,,,,8-...,...-x,,,3.680
+UTAH,Troy Stecher ( TRADE ),D,3,,,,,,7-...,...-x,,,2.453
+VAN,Teodors Blugers,C,4,11-...,...-11,,,,,,,,2.010
+VAN,Brock Boeser,RW,1,,,,,,,18,,,8.040
+VAN,Thatcher Demko,G,1,,,,,,13-...,...-13,,,10.470
+VAN,Phillip Di Giuseppe,LW,4,,,,4-...,...-8,,,,,2.010
+VAN,Dakota Joshua,LW,3,,,,,15-...,...-25,,,,2.680
+VAN,Elias Lindholm,C,1,,,,,,25-...,...-8,,,8.040
+VAN,Ilya Mikheyev,RW,3,11-19,,,,,,,,,2.680
+VAN,Tyler Myers,D,3,,,,,,3-13,,,,2.453
+VAN,Tucker Poolman,D,0,11-...,...,...,...,...,...,...-x,,,0.000
+VAN,Carson Soucy,D,2,11-14,15-...,...,"...-4 , 22-...",...,...-3,,,,3.680
+VAN,Pius Suter,C,3,,15-...,...-12,,,,,,,2.680
+VAN,Nikita Zadorov,D,2,,,,6,,,,,,3.680
+VAN,Elias Lindholm ( TRADE ),C,1,,,,31-...,...,...,...-x,,,-8.040
+VAN,Andrei Kuzmenko ( TRADE ),LW,2,,,,31-...,...,...,...-x,,,4.020
+VAN,Nikita Zadorov ( TRADE ),D,2,,30-...,...,...,...,...,...-x,,,-3.680
+VAN,Anthony Beauvillier ( TRADE ),LW,5,,28-...,...,...,...,...,...-x,,,1.608
+VGK,Michael Amadio,RW,3,,,,"10 , 18-26",,,,,,2.680
+VGK,Tobias Bjornfot,D,6,,,,13-...,...,...-4,,,,1.227
+VGK,William Carrier,LW,4,12-14,2,,6-...,...,"...-12 , 26-...",...-x,,,2.010
+VGK,Paul Cotter,LW,5,,,,,12,,,,,1.608
+VGK,Pavel Dorofeyev,LW,2,,,,27-...,...,"...-7 , 19",,,,4.020
+VGK,Jack Eichel,C,1,,,,13-...,...,...-2,,,,8.040
+VGK,Nicolas Hague,D,3,,2-18,,,,,,,,2.453
+VGK,Tomas Hertl,C,2,,,,,,9-...,...-5,,,4.020
+VGK,Adin Hill,G,1,,,"2-15 , 19-...",...-22,,25-...,...-8,,,10.470
+VGK,Brett Howden,LW,3,,,,,22-...,...-9,,,,2.680
+VGK,Ben Hutton,D,4,,,,1-...,...-8,,,,,1.840
+VGK,William Karlsson,C,3,,,,4-27,,,,,,2.680
+VGK,Keegan Kolesar,RW,4,,,19-21,4,,,,,,2.010
+VGK,Kaedan Korczak,D,4,,,12-...,...-6,,,,,,1.840
+VGK,Robin Lehner,G,3,,,21-23,10,,,,,,3.490
+VGK,Anthony Mantha,RW,3,,,,,,,16-x,,,2.680
+VGK,Alec Martinez,D,1,10-17,"5 , 22-...",...-15,,,7-14,,,,7.360
+VGK,Daniil Miromanov,D,5,10-...,...,...,...,...-6,,,,,1.472
+VGK,Jiri Patera,G,4,,,,,,,,,,2.620
+VGK,Alex Pietrangelo,D,2,14-24,,,,,19-28,5-x,,,3.680
+VGK,Nicolas Roy,C,4,27-...,...-14,,,,,5-10,,,2.010
+VGK,Chandler Stephenson,C,2,,8-16,,,,,16-x,,,4.020
+VGK,Mark Stone,RW,2,,,,,22-...,...,...-x,,,4.020
+VGK,Shea Theodore,D,2,,25-...,...,...,...-19,,,,,3.680
+VGK,Logan Thompson,G,2,,,21-23,10,,,,,,5.230
+VGK,Zach Whitecloud,D,3,10-...,...-8,,6,,,,,,2.453
+VGK,Tomas Hertl ( TRADE ),C,2,,,,,,8-...,...-x,,,-4.020
+VGK,Noah Hanifin ( TRADE ),D,1,,,,,,6-...,...-x,,,-7.360
+VGK,Daniil Miromanov ( TRADE ),D,5,,,,,,6-...,...-x,,,1.472
+VGK,Anthony Mantha ( TRADE ),RW,3,,,,,,5-...,...-x,,,-2.680
+WPG,Morgan Barron,LW,4,,,,,,,18,,,2.010
+WPG,Kyle Connor,LW,1,,,12-...,...-13,,,,,,8.040
+WPG,Brenden Dillon,D,2,,,,,,2,,,,3.680
+WPG,David Gustafsson,C,5,,,27-...,...,...-10,,,,,1.608
+WPG,Ville Heinola,D,4,11-...,...,...,...-9,,,,,,1.840
+WPG,Rasmus Kupari,RW,4,,17-...,...,...-7,,,,,,2.010
+WPG,Vladislav Namestnikov,C,4,,,2-7,,,,,,,2.010
+WPG,Nino Niederreiter,RW,3,,,,,,,4-13,,,2.680
+WPG,Mark Scheifele,C,1,,,,13-27,,13,,,,8.040
+WPG,Nate Schmidt,D,3,,,,,,5,,,,2.453
+WPG,Tyler Toffoli,RW,2,,,,,,,1,,,4.020
+WPG,Gabriel Vilardi,RW,1,19-...,...-28,,22-24,,2-28,,,,8.040
+WPG,Tyler Toffoli ( TRADE ),RW,2,,,,,,8-...,...-x,,,-4.020
+WPG,Colin Miller ( TRADE ),D,4,,,,,,8-...,...-x,,,-1.840
+WPG,Sean Monahan ( TRADE ),C,2,,,,,2-...,...,...-x,,,-4.020
+WSH,Nicklas Backstrom,C,1,,2-...,...,...,...,...,...-x,,,8.040
+WSH,Nic Dowd,C,4,18-...,...-8,,,22-...,...-11,,,,2.010
+WSH,Joel Edmundson,D,3,13-...,...-14,,18,,,,,,2.453
+WSH,Martin Fehervary,D,1,,11-21,30,,20-...,...-11,,,,7.360
+WSH,Nick Jensen,D,2,,,,,26-27,,15-x,,,3.680
+WSH,Darcy Kuemper,G,1,,10-14,,,,7,,,,10.470
+WSH,Evgeny Kuznetsov,C,2,,18-22,14,,,,,,,4.020
+WSH,Charlie Lindgren,G,2,,,,,,,,,,5.230
+WSH,Anthony Mantha,RW,3,,10-14,,,,,,,,2.680
+WSH,Connor McMichael,LW,4,,,20-21,,,,,,,2.010
+WSH,Sonny Milano,LW,3,29,,14-...,...,"...-13 , 26-27",26-28,,,,2.680
+WSH,T.J. Oshie,RW,2,,27-...,"...-7 , 17-...",...-7,24-...,"...-9 , 20-22",2-7,,,4.020
+WSH,Alexander Ovechkin,LW,1,,,,13-16,,,,,,8.040
+WSH,Max Pacioretty,LW,2,13-...,...,...,...-2,,,,,,4.020
+WSH,Aliaksei Protas,RW,4,,,,,,"13 , 20-22",,,,2.010
+WSH,Rasmus Sandin,D,2,,,,5-20,,30,9-x,,,3.680
+WSH,Trevor van Riemsdyk,D,3,,8-14,,,8-13,,,,,2.453
+WSH,Tom Wilson,RW,1,,,,11,,11,,,,8.040
+WSH,Evgeny Kuznetsov ( TRADE ),C,2,,,,,,8-...,...-x,,,4.020
+WSH,Joel Edmundson ( TRADE ),D,3,,,,,,7-...,...-x,,,2.453
+WSH,Anthony Mantha ( TRADE ),RW,3,,,,,,5-...,...-x,,,2.680
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+TEAM,PLAYER,POSITION,DEPTH,OCT ( 10 ),NOV ( 11 ),DEC ( 12 ),JAN ( 1 ),FEB ( 2 ),MAR ( 3 ),APR ( 4 ),MAY ( 5 ),JUN ( 6 ),CALC_VALUE
+ANA,Leo Carlsson,C,1,,27-...,...-9,,,,,,,8.040
+ANA,Brock Colangelo,RW,0,,,,,,14-23,,,,0.000
+ANA,Robby Fabbri,RW,2,,13-...,...-11,,27-...,...,...-16,,,4.020
+ANA,Cam Fowler,D,1,,8-...,...-1,,,,,,,7.360
+ANA,John Gibson,G,2,,,,,,,,,,10.465
+ANA,Radko Gudas,D,2,,,,,8,,,,,3.680
+ANA,Ross Johnston,LW,5,,,,,,14-...,...-16,,,1.608
+ANA,Jackson LaCombe,D,2,12-18,,,,,,,,,3.680
+ANA,Isac Lundeström,C,4,18-20,,,21,,,,,,2.010
+ANA,Brock McGinn,LW,4,,19-...,"...-4 , 28-...",...,...,...,...-16,,,2.010
+ANA,Mason McTavish,C,2,,10-22,,,,,,,,4.020
+ANA,Pavel Mintyukov,D,3,20,,,,,,,,,2.453
+ANA,Sam Nesterenko,RW,0,,,,,,20,,,,0.000
+ANA,Troy Terry,RW,3,,,,,2,,,,,2.680
+ANA,Jacob Trouba,D,2,,,,,,30,5-9,,,3.680
+ANA,Urho Vaakanainen,D,4,,15-...,...-4,,,,,,,1.840
+ANA,Trevor Zegras,LW,2,,,6-...,...-18,25-...,...-1,,,,4.020
+ANA,Jacob Trouba ( TRADE ),D,2,,,6-...,...,...,...,...-x,,,-3.680
+ANA,Urho Vaakanainen ( TRADE ),D,4,,,6-...,...,...,...,...-x,,,1.840
+ANA,Cam Fowler ( TRADE ),D,1,,,14-...,...,...,...,...-x,,,7.360
+ANA,Ville Husso ( TRADE ),G,3,,,,,,,,,,-6.977
+ANA,Brian Dumoulin ( TRADE ),D,3,,,,,,6-...,...-x,,,2.453
+BOS,Brandon Carlo,D,2,,,,28,,,,,,3.680
+BOS,Trent Frederic,C,3,,,,20-22,27-...,...-2,,,,2.680
+BOS,Mark Kastelic,C,4,,18,,"11-14 , 22-...",...-1,22-...,...-15,,,2.010
+BOS,Cole Koepke,RW,4,,,,18-25,,,,,,2.010
+BOS,Hampus Lindholm,D,1,,14-...,...,...,...,...,...-15,,,7.360
+BOS,Brad Marchand,LW,2,,,,,,2-6,,,,4.020
+BOS,Charlie McAvoy,D,1,,,,14-28,22-...,...,...-15,,,7.360
+BOS,Andrew Peeke,D,3,,7-16,,,,,,,,2.453
+BOS,Matt Poitras,C,5,8-10,,,,,,,,,1.608
+BOS,Jeremy Swayman,G,1,,,,23,,,,,,20.930
+BOS,Oliver Wahlstrom,RW,0,,,,28-30,,,,,,0.000
+BOS,Trent Frederic ( TRADE ),C,3,,,,,,4-...,...-x,,,2.680
+BOS,Max Jones ( TRADE ),LW,3,,,,,,4-...,...-x,,,2.680
+BOS,Justin Brazeau ( TRADE ),RW,3,,,,,,6-...,...-x,,,2.680
+BOS,Marat Khusnutdinov ( TRADE ),C,4,,,,,,6-...,...-x,,,-2.010
+BOS,Jakob Lauko ( TRADE ),LW,4,,,,,,6-...,...-x,,,-2.010
+BOS,Henri Jokiharju ( TRADE ),D,1,,,,,,7-...,...-x,,,-7.360
+BOS,Brandon Carlo ( TRADE ),D,2,,,,,,7-...,...-x,,,3.680
+BOS,Brad Marchand ( TRADE ),LW,2,,,,,,7-...,...-x,,,4.020
+BOS,Charlie Coyle ( TRADE ),C,2,,,,,,7-...,...-x,,,4.020
+BOS,Casey Mittelstadt ( TRADE ),C,2,,,,,,7-...,...-x,,,-4.020
+BUF,Nicolas Aubé-Kubel,RW,5,5-26,,31,,,,,,,1.608
+BUF,Zach Benson,LW,5,22-...,...-2,,,,20,,,,1.608
+BUF,Jacob Bryson,D,4,,,,4-6,,,,,,1.840
+BUF,Connor Clifton,D,3,,,,28-...,...-2,,,,,2.453
+BUF,Rasmus Dahlin,D,1,,,5-17,,,29,,,,7.360
+BUF,Jordan Greenway,LW,3,19,16-...,"...-7 , 17-...",...,...-8,"8 , 25-...",...-17,,,2.680
+BUF,Tyson Kozak,C,0,,,,,2-4,,5-17,,,0.000
+BUF,Ji?í Kulich,LW,2,,,,9-17,,"8-10 , 17-23",,,,4.020
+BUF,Sam Lafferty,RW,4,,30-...,...-17,,,23-29,,,,2.010
+BUF,Ukko-Pekka Luukkonen,G,1,,14-16,,,4,,,,,20.930
+BUF,Beck Malenstyn,LW,4,,,,6-11,8,,15-17,,,2.010
+BUF,Ryan McLeod,C,3,,,,20-23,,,,,,2.680
+BUF,Josh Norris,C,2,,,,,,15-...,...-17,,,4.020
+BUF,JJ Peterka,LW,1,10-12,,,,,12-17,,,,8.040
+BUF,Owen Power,D,2,,,,,,,13-17,,,3.680
+BUF,Mattias Samuelsson,D,3,,14-...,...-9,9-11,4-8,,,,,2.453
+BUF,Tage Thompson,C,1,,14-23,,,4,,,,,8.040
+BUF,Jason Zucker,RW,3,,,,21-23,27-...,...-8,,,,2.680
+BUF,Henri Jokiharju ( TRADE ),D,1,,,,,,7-...,...-x,,,7.360
+BUF,Nicolas Aubé-Kubel ( TRADE ),RW,5,,,,,,7-...,...-x,,,1.608
+BUF,Jacob Bernard-Docker ( TRADE ),D,4,,,,,,7-...,...-x,,,-1.840
+BUF,Dylan Cozens ( TRADE ),C,2,,,,,,7-...,...-x,,,4.020
+BUF,Dennis Gilbert ( TRADE ),D,4,,,,,,7-...,...-x,,,1.840
+BUF,Josh Norris ( TRADE ),C,2,,,,,,7-...,...-x,,,-4.020
+CAR,Sebastian Aho,C,1,,,,30,,,,,,8.040
+CAR,Frederik Andersen,G,1,28-...,...,...,...-15,,,,,,20.930
+CAR,William Carrier,RW,3,,,,5-...,...,...,...-10,,,2.680
+CAR,Jack Drury,C,4,,,13-...,...-2,,,,,,2.010
+CAR,Jesper Fast,RW,4,11-...,...,...,...,...,...,...-17,,,2.010
+CAR,Shayne Gostisbehere,D,3,,,28-...,...-10,,22,10-13,,,2.453
+CAR,Taylor Hall,LW,2,,,,30,,,,,,4.020
+CAR,Juha Jääskä,D,0,,,,,4,,,,,0.000
+CAR,Seth Jarvis,LW,1,,11-23,,,,,,,,8.040
+CAR,Tyson Jost,C,5,,,,2-...,...-8,,,,,1.608
+CAR,Pyotr Kochetkov,G,2,,"16 , 25-30",,,,,,,,10.465
+CAR,Jesperi Kotkaniemi,C,2,,,,,,,8-13,,,4.020
+CAR,Brendan Lemieux,LW,4,11-15,,,,,,,,,2.010
+CAR,Dmitry Orlov,D,2,,,,,,6-15,,,,3.680
+CAR,Mikko Rantanen,RW,1,,,,,8,,,,,8.040
+CAR,Jack Roslovic,RW,1,,,,28,,,,,,8.040
+CAR,Jordan Stall,C,3,,,,,,"22 , 30-...",...-5,,,2.680
+CAR,Andrei Svechnikov,LW,2,,,,,1,11-25,4-5,,,4.020
+CAR,Taylor Hall ( TRADE ),LW,2,,,,24-...,...,...,...-x,,,-4.020
+CAR,Jack Drury ( TRADE ),C,4,,,,24-...,...,...,...-x,,,2.010
+CAR,Martin Necas ( TRADE ),RW,2,,,,24-...,...,...,...-x,,,4.020
+CAR,Mikko Rantanen ( TRADE ),RW,1,,,,24-...,...,...,...-x,,,-8.040
+CAR,Mark Jankowski ( TRADE ),LW,4,,,,,,7-...,...-x,,,-2.010
+CAR,Mikko Rantanen ( TRADE ),RW,1,,,,,,7-...,...-x,,,8.040
+CAR,Logan Stankoven ( TRADE ),RW,3,,,,,,7-...,...-x,,,-2.680
+CBJ,Zach Aston-Reese,LW,6,,,,,,,17,,,1.340
+CBJ,Yegor Chinakhov,LW,2,,29-...,...,...,...,...-1,,,,4.020
+CBJ,Jake Christiansen,D,2,,,,,,15-24,12-17,,,3.680
+CBJ,Justin Danforth,RW,4,10-15,,12-...,...-18,,,,,,2.010
+CBJ,Dante Fabbro,D,4,,,19-21,,4-8,29,,,,1.840
+CBJ,Erik Gudbranson,D,3,17-...,...,...,...,...,...-21,,,,2.453
+CBJ,Boone Jenner,LW,3,10-...,...,...,...,...-8,,,,,2.680
+CBJ,Jack Johnson,D,4,,,17,20,,,,,,1.840
+CBJ,Kent Johnson,RW,3,19-...,...-18,,,,,,,,2.680
+CBJ,Kevin Labanc,RW,2,,,,,22-...,...,...-17,,,4.020
+CBJ,Kirill Marchenko,RW,1,,,,,4-8,,,,,8.040
+CBJ,Denton Mateychuk,D,0,,,,20-23,,,,,,0.000
+CBJ,Elvis Merzlikins,G,1,17-19,,23,,,,10-17,,,20.930
+CBJ,Sean Monahan,C,0,,,,9-...,...,...-21,,,,0.000
+CBJ,Cole Sillinger,C,3,,27,,"9 , 22-25",,1-24,,,,2.680
+CBJ,Daniil Tarasov,G,2,,,,,,,,,,10.465
+CBJ,Dmitri Voronkov,LW,1,10-30,,,,,,,,,8.040
+CBJ,Zach Werenski,D,1,,,,,4,,,,,7.360
+CBJ,David Jiricek ( TRADE ),D,4,,30-...,...,...,...,...,...-x,,,1.840
+CBJ,Luke Kunin ( TRADE ),LW,3,,,,,,7-...,...-x,,,-2.680
+CGY,Mikael Backlund,C,2,,,,,,14-25,,,,4.020
+CGY,Kevin Bahl,D,2,,,,26-...,...-23,,,,,3.680
+CGY,Joel Farabee,LW,3,,,,,,22,,,,2.680
+CGY,Samuel Honzek,LW,5,19-28,,,,,,,,,1.608
+CGY,Justin Kirkland,LW,0,,30-...,...,...,...,...,...-17,,,0.000
+CGY,Andrei Kuzmenko,RW,1,,,14-21,,,,,,,8.040
+CGY,Anthony Mantha,RW,3,,7-...,...,...,...,...,...-17,,,2.680
+CGY,Kevin Rooney,C,4,12-22,,,,,,,,,2.010
+CGY,Yegor Sharangovich,LW,1,9-24,,,,,,,,,8.040
+CGY,Dan Vladar,G,2,,,,,,,,,,10.465
+CGY,MacKenzie Weegar,D,1,,,,,,22,,,,7.360
+CGY,Connor Zary,LW,2,,,,11-...,...-8,"14-17 , 29-...",...-17,,,4.020
+CGY,Joel Farabee ( TRADE ),LW,3,,,,31-...,...,...,...-x,,,-2.680
+CGY,Morgan Frost ( TRADE ),C,2,,,,31-...,...,...,...-x,,,-4.020
+CGY,Andrei Kuzmenko ( TRADE ),RW,1,,,,31-...,...,...,...-x,,,8.040
+CHI,Joey Anderson,RW,3,19,,,,,,,,,2.680
+CHI,Louis Crevier,D,0,,,,,5-8,,,,,0.000
+CHI,Colton Dach,C,0,,,,,,22-...,...-15,,,0.000
+CHI,Jason Dickinson,C,3,,,,,7-...,"...-8 , 23-...",...-15,,,2.680
+CHI,Nick Foligno,LW,3,,,15,,,1-5,,,,2.680
+CHI,Seth Jones,D,1,,16-...,...-19,24,,,,,,7.360
+CHI,Philipp Kurashev,C,2,,,,,,1-5,,,,4.020
+CHI,Pat Maroon,LW,4,19,,,20,,,,,,2.010
+CHI,Alec Martinez,D,1,17-...,...-10,9-...,...-10,,23-...,...-10,,,7.360
+CHI,Petr Mrázek,G,1,,,9-17,,,,,,,20.930
+CHI,Connor Murphy,D,3,,,,3-30,,,10,,,2.453
+CHI,Cole Smith,RW,0,,,"9 , 14-29",10-...,...-1,,,,,0.000
+CHI,Arvid Söderblom,G,2,,,,,,,,,,10.465
+CHI,Isaak Phillips ( TRADE ),D,4,,,,15-...,...,...,...-x,,,1.840
+CHI,Taylor Hall ( TRADE ),LW,2,,,,24-...,...,...,...-x,,,4.020
+CHI,Seth Jones ( TRADE ),D,1,,,,,,1-...,...-x,,,7.360
+CHI,Petr Mrázek ( TRADE ),G,1,,,,,,7-...,...-x,,,20.930
+CHI,Craig Smith ( TRADE ),RW,4,,,,,,7-...,...-x,,,2.010
+CHI,Joe Veleno ( TRADE ),C,4,,,,,,7-...,...-x,,,-2.010
+COL,Mackenzie Blackwood,G,1,,,10,,,,,,,20.930
+COL,Ross Colton,C,3,30-...,...,...-5,,,,8-13,,,2.680
+COL,Jonathan Drouin,LW,3,12-...,"...-13 , 25-...",...-27,8,,,3-13,,,2.680
+COL,Alexandar Georgiev,G,1,,15-18,,,,,,,,20.930
+COL,Samuel Girard,D,2,,,,9-14,,20-22,2-8,,,3.680
+COL,Ivan Ivan,C,0,,,31-...,...-11,,,,,,0.000
+COL,Erik Johnson,D,4,,,,,,25-29,,,,1.840
+COL,Joel Kiviranta,RW,4,,,,,,27-31,,,,2.010
+COL,Oliver Kylington,D,4,18-24,29-...,...,...,...-2,,,,,1.840
+COL,Gabriel Landeskog,LW,1,9-...,...,...,...,...,...,...-13,,,8.040
+COL,Artturi Lehkonen,LW,2,9-...,...-2,,,,,13,,,4.020
+COL,Ryan Lindgren,D,1,,,,,,,10-13,,,7.360
+COL,Nathan MacKinnon,C,1,,,,,,,10-13,,,8.040
+COL,Josh Manson,D,2,,30-...,...-22,,6-...,"...-4 , 16-...",...-13,,,3.680
+COL,Martin Ne?as,RW,2,,,,,,,3-8,,,4.020
+COL,Valeri Nichushkin,RW,2,9-...,...-13,,2-...,...-23,,13,,,4.020
+COL,Matt Stienburg,C,0,,2-5,,,,,,,,0.000
+COL,Devon Toews,D,1,14-20,,,,,,,,,7.360
+COL,Scott Wedgewood,G,2,,,,,,,,,,10.465
+COL,Miles Wood,LW,4,30-...,"...-13 , 29-...",...,...-25,,,12,,,2.010
+COL,Justus Annunen ( TRADE ),G,2,,30-...,...,...,...,...,...-x,,,10.465
+COL,Scott Wedgewood ( TRADE ),G,2,,30-...,...,...,...,...,...-x,,,-10.465
+COL,Mackenzie Blackwood ( TRADE ),G,1,,,9-...,...,...,...,...-x,,,-20.930
+COL,Alexandar Georgiev ( TRADE ),G,1,,,9-...,...,...,...,...-x,,,20.930
+COL,Givani Smith ( TRADE ),C,5,,,9-...,...,...,...,...-x,,,-1.608
+COL,Juuso Parssinen ( TRADE ),LW,5,,,28-...,...,...,...,...-x,,,-1.608
+COL,Jack Drury ( TRADE ),C,4,,,,24-...,...,...,...-x,,,-2.010
+COL,Martin Ne?as ( TRADE ),RW,2,,,,24-...,...,...,...-x,,,-4.020
+COL,Mikko Rantanen ( TRADE ),RW,1,,,,24-...,...,...,...-x,,,8.040
+COL,Calvin de Haan ( TRADE ),D,3,,,,,,1-...,...-x,,,2.453
+COL,Ryan Lindgren ( TRADE ),D,1,,,,,,1-...,...-x,,,-7.360
+COL,Juuso Parssinen ( TRADE ),LW,5,,,,,,1-...,...-x,,,1.608
+COL,Jimmy Vesey ( TRADE ),LW,4,,,,,,1-...,...-x,,,-2.010
+COL,Erik Johnson ( TRADE ),D,4,,,,,,7-...,...-x,,,-1.840
+COL,Charlie Coyle ( TRADE ),C,2,,,,,,7-...,...-x,,,-4.020
+COL,Casey Mittelstadt ( TRADE ),C,2,,,,,,7-...,...-x,,,4.020
+COL,Oliver Kylington ( TRADE ),D,4,,,,,,7-...,...-x,,,1.840
+COL,Brock Nelson ( TRADE ),C,2,,,,,,7-...,...-x,,,-4.020
+COL,Calum Ritchie ( TRADE ),RW,5,,,,,,7-...,...-x,,,1.608
+DAL,Jamie Benn,LW,3,,,,,,,3-5,,,2.680
+DAL,Liam Bichsel,D,3,,,,,25-...,...-14,,,,2.453
+DAL,Mavrik Bourque,RW,5,10-13,,,,4,,,,,1.608
+DAL,Casey DeSmith,G,2,,,,,,,,,,10.465
+DAL,Matt Dumba,D,3,13-19,,12-29,,,,,,,2.453
+DAL,Thomas Harley,D,1,,,16-18,,,,,,,7.360
+DAL,Miro Heiskanen,D,1,,,,31-...,...,...,...-16,,,7.360
+DAL,Roope Hintz,C,1,,27,,16-19,,9-14,,,,8.040
+DAL,Nils Lundkvist,D,4,,23-27,"14 , 18",24-...,...,...,...-16,,,1.840
+DAL,Ilya Lyubushkin,D,2,,,,,7-8,,,,,3.680
+DAL,Mason Marchment,LW,2,,7,29-...,...-31,,,12-14,,,4.020
+DAL,Tyler Seguin,RW,2,15-19,2,2-...,...,...,...,...-14,,,4.020
+DAL,Logan Stankoven,RW,3,,29-...,...-1,,,,,,,2.680
+DAL,Sam Steel,C,3,19,,,,,31,,,,2.680
+DAL,Cody Ceci ( TRADE ),D,1,,,,,1-...,...,...-x,,,-7.360
+DAL,Mikael Granlund ( TRADE ),LW,2,,,,,1-...,...,...-x,,,-4.020
+DAL,Mikko Rantanen ( TRADE ),RW,1,,,,,,7-...,...-x,,,-8.040
+DAL,Logan Stankoven ( TRADE ),RW,3,,,,,,7-...,...-x,,,2.680
+DET,Ben Chiarot,D,1,34,,23,,,,,,,7.360
+DET,J.T. Compher,C,2,,24,,27-...,...-4,,,,,4.020
+DET,Andrew Copp,C,3,,,,,23-...,...,...-17,,,2.680
+DET,Simon Edvinsson,D,2,,16,20-23,,,,,,,3.680
+DET,Christian Fischer,RW,3,14,,,,,,,,,2.680
+DET,Erik Gustafsson,D,3,,,,,,22-...,...-17,,,2.453
+DET,Patrick Kane,RW,2,,25-...,...-3,23-...,...-1,,,,,4.020
+DET,Marco Kasper,C,0,,,14,,,,,,,0.000
+DET,Alex Lyon,G,2,,,"3-9 , 14",,,,,,,10.465
+DET,Carter Mazur,RW,0,,,,,,7-...,...-17,,,0.000
+DET,Tyler Motte,LW,4,19-...,...-2,,16-25,,,,,,2.010
+DET,Petr Mrázek,G,1,,,,,,25-...,...-8,,,20.930
+DET,Jeff Petry,D,2,12-17,,,4-...,...,...-22,,,,3.680
+DET,Michael Rasmussen,LW,3,,16,,,25-...,...-4,,,,2.680
+DET,Elmer Söderblom,LW,0,,,,,,"22 , 25-...","...-1 , 10-17",,,0.000
+DET,Cam Talbot,G,1,,,"3-9 , 14-18",,,25,,,,20.930
+DET,Vladimir Tarasenko,LW,2,30,,,27,,,,,,4.020
+DET,Olli Maatta ( TRADE ),D,3,29-...,...,...,...,...,...,...-x,,,2.453
+DET,Ville Husso ( TRADE ),G,3,,,,,,,,,,6.977
+DET,Petr Mrázek ( TRADE ),G,1,,,,,,7-...,...-x,,,-20.930
+DET,Craig Smith ( TRADE ),RW,4,,,,,,7-...,...-x,,,-2.010
+DET,Joe Veleno ( TRADE ),C,4,,,,,,7-...,...-x,,,2.010
+EDM,Viktor Arvidsson,RW,2,,14-...,...-16,,,,,,,4.020
+EDM,Travis Dermott,D,0,,21,,,,,,,,0.000
+EDM,Leon Draisaitl,C,2,,,,,,20-27,5-16,,,4.020
+EDM,Mattias Ekholm,D,1,,,,,1,"6-16 , 27-...","...-9 , 13-16",,,7.360
+EDM,Trent Frederic,C,3,,,,,,4-...,"...-3 , 7-16",,,2.680
+EDM,Adam Henrique,C,3,,,,,4,,,,,2.680
+EDM,Zach Hyman,RW,1,,21-...,...-3,,,16,13-16,,,8.040
+EDM,Mattias Janmark,LW,3,,,,,,13,,,,2.680
+EDM,Evander Kane,LW,2,9-...,...,...,...,...,...,...-16,,,4.020
+EDM,Kasperi Kapanen,RW,4,,,,30,,,,,,2.010
+EDM,John Klingberg,D,4,,,,18-27,,6-26,1-16,,,1.840
+EDM,Connor McDavid,C,1,31-...,...-4,,21-25,,22-...,...-7,,,8.040
+EDM,Ryan Nugent-Hopkins,LW,1,,,22,,,,9-13,,,8.040
+EDM,Darnell Nurse,D,2,,18-21,,,27-...,...-1,16,,,3.680
+EDM,Stuart Skinner,LW,4,,,,,,27-...,...-9,,,2.010
+EDM,Troy Stecher,D,3,,,,,,,14-16,,,2.453
+EDM,Jake Walman,D,1,,,,,,,9-16,,,7.360
+EDM,Trent Frederic ( TRADE ),C,3,,,,,,4-...,...-x,,,-2.680
+EDM,Max Jones ( TRADE ),LW,3,,,,,,4-...,...-x,,,-2.680
+EDM,Jake Walman ( TRADE ),D,1,,,,,,6-...,...-x,,,-7.360
+FLA,Aleksander Barkov,C,1,12-26,,14-16,,,,2-6,,,8.040
+FLA,Sam Bennett,C,2,,12,18,,,,8-12,,,4.020
+FLA,Adam Boqvist,D,3,10,,,,,,,,,2.453
+FLA,Jesper Boqvist,RW,4,,,20,,,,,,,2.010
+FLA,Aaron Ekblad,D,1,,,,"6 , 11-22",,11-...,...-15,,,7.360
+FLA,Jonah Gadjovich,LW,4,19-...,"...-7 , 25",22-...,...-29,,,,,,2.010
+FLA,Dmitry Kulikov,D,2,,,,,,20-...,...-12,,,3.680
+FLA,Anton Lundell,C,3,,27,,,,,,,,2.680
+FLA,Brad Marchand,LW,2,,,,,,8-23,,,,4.020
+FLA,Niko Mikkola,D,2,,,28-...,...-6,,,,,,3.680
+FLA,Tomáš Nosek,C,4,8-28,,,,,,12,,,2.010
+FLA,Mackie Samoskevich,RW,3,,,,,"1-4 , 8",,,,,2.680
+FLA,Nico Sturm,G,2,,,,,,,,,,10.465
+FLA,Matthew Tkachuk,RW,2,12-19,,,,22-...,...,...-15,,,4.020
+FLA,Seth Jones ( TRADE ),D,1,,,,,,1-...,...-x,,,-7.360
+FLA,Vitek Vanecek ( TRADE ),C,5,,,,,,5-...,...-x,,,-1.608
+FLA,Nico Sturm ( TRADE ),G,2,,,,,,,,,,-10.465
+FLA,Chris Driedger ( TRADE ),G,2,,,,,,6-...,...-x,,,10.465
+FLA,Kaapo Kahkonen ( TRADE ),G,2,,,,,,6-...,...-x,,,-10.465
+FLA,Brad Marchand ( TRADE ),LW,2,,,,,,7-...,...-x,,,-4.020
+LA,Mikey Anderson,D,1,,,,,1-8,,,,,7.360
+LA,Quinton Byfield,C,2,,,,,,,15,,,4.020
+LA,Phillip Danault,C,3,,,22,,,,,,,2.680
+LA,Drew Doughty,D,1,10-...,...,...,...-27,26,,7-12,,,7.360
+LA,Joel Edmundson,D,3,,,,10-11,,,7-15,,,2.453
+LA,Tanner Jeannot,LW,3,,9-13,,,,27-...,...-17,,,2.680
+LA,Caleb Jones,D,4,,16-...,...-7,,,,,,,1.840
+LA,Arthur Kaliyev,RW,5,10-...,...,...-22,,,,,,,1.608
+LA,Darcy Kuemper,G,1,16-22,16-30,,,,,,,,20.930
+LA,Alex Laferriere,LW,1,,,,16-22,,30,,,,8.040
+LA,Trevor Lewis,RW,4,,,4-...,...-1,,,,,,2.010
+LA,Trevor Moore,RW,3,,29,14-...,...-1,,23,,,,2.680
+LA,Akil Thomas,C,4,,27-...,...-4,,,,,,,2.010
+LA,Alex Turcotte,LW,4,,5-13,,,,25-...,...-10,,,2.010
+LA,Andrei Kuzmenko ( TRADE ),RW,1,,,,,,7-...,...-x,,,-8.040
+MIN,Zach Bogosian,D,3,,,,,28,,,,,2.453
+MIN,Jonas Brodin,D,1,,"14-16 , 27-...",...-12,9-...,...-1,"2-19 , 24",,,,7.360
+MIN,Declan Chisholm,D,3,10-12,,,,,25-31,,,,2.453
+MIN,Joel Eriksson Ek,C,2,13-15,16,6-27,,"8 , 25-...",...,...-6,,,4.020
+MIN,Brock Faber,D,1,,,,9-15,,,,,,7.360
+MIN,Marcus Foligno,LW,3,,,,,,17-25,,,,2.680
+MIN,Filip Gustavsson,G,1,,,15-21,18,,,,,,20.930
+MIN,Ryan Hartman,C,3,19-29,,,,4-...,...-2,,,,2.680
+MIN,Marcus Johansson,LW,2,15,,,18-...,...-1,19,,,,4.020
+MIN,Kirill Kaprizov,LW,1,,23,27-...,"...-20 , 29-...",...,...,...-6,,,8.040
+MIN,Marat Khusnutdinov,C,4,,23-27,,,,,,,,2.010
+MIN,Jakub Lauko,LW,4,,27-...,"...-7 , 15-...",...-15,6-22,,,,,2.010
+MIN,Jake Middleton,D,2,,,14-...,...-4,,,6-12,,,3.680
+MIN,Jared Spurgeon,D,2,13-26,,,2-20,,,12,,,3.680
+MIN,Yakov Trenin,RW,3,,,14-21,,,,,,,2.680
+MIN,Mats Zuccarello,RW,1,,16-...,...-12,,,,,,,8.040
+MIN,David Jiricek ( TRADE ),D,4,,30-...,...,...,...,...,...-x,,,-1.840
+MIN,Gustav Nyquist ( TRADE ),RW,1,,,,,,1-...,...-x,,,-8.040
+MIN,Justin Brazeau ( TRADE ),RW,3,,,,,,6-...,...-x,,,-2.680
+MIN,Marat Khusnutdinov ( TRADE ),C,4,,,,,,6-...,...-x,,,2.010
+MIN,Jakob Lauko ( TRADE ),LW,4,,,,,,6-...,...-x,,,2.010
+MTL,Joel Armia,RW,2,,,,,,12,,,,4.020
+MTL,Justin Barron,D,3,26-29,,,,,,,,,2.453
+MTL,Kirby Dach,C,2,,,,,25-...,...,...-16,,,4.020
+MTL,Kaiden Guhle,D,1,19-29,,5,30-...,...,...-27,,,,7.360
+MTL,Raphaël Harvey-Pinard,LW,4,9-...,...-27,,,,,,,,2.010
+MTL,Emil Heineman,RW,5,,,,14-...,...-9,,6-14,,,1.608
+MTL,Patrik Laine,LW,2,9-...,...,...-1,3-10,,8-11,,,,4.020
+MTL,Mike Matheson,D,1,,26-27,,,,,,,,7.360
+MTL,Michael Pezzetta,LW,6,,,,,22-...,...-6,,,,1.340
+MTL,David Savard,D,2,,16,12,3-10,,,6,,,3.680
+MTL,Juraj Slafkovský,RW,1,22-27,,,,,,,,,8.040
+MTL,Jayden Struble,D,0,9-14,,,,,,,,,0.000
+MTL,Justin Barron ( TRADE ),D,3,,,18-...,...,...,...,...-x,,,2.453
+MTL,Alexandre Carrier ( TRADE ),D,2,,,18-...,...,...,...,...-x,,,-3.680
+NJ,Jake Allen,G,2,,,,,,,,,,10.465
+NJ,Nathan Bastian,RW,4,,4-...,...-8,,,,,,,2.010
+NJ,Paul Cotter,LW,4,,,,,,,15-16,,,2.010
+NJ,Cody Glass,RW,4,,,,,,26-31,,,,2.010
+NJ,Dougie Hamilton,D,1,,,,,,7-...,...-15,,,7.360
+NJ,Erik Haula,C,3,,,,6-...,...-2,,,,,2.680
+NJ,Nico Hischier,C,2,,,,27-...,...-8,,,,,4.020
+NJ,Jack Hughes,C,1,,,,,,4-...,...-16,,,8.040
+NJ,Luke Hughes,D,2,4-22,,,,,28,,,,3.680
+NJ,Curtis Lazar,C,4,30-...,...,"...-14 , 19-23",,,20,,,,2.010
+NJ,Jacob Markström,G,1,,,,25-...,...,...-1,,,,20.930
+NJ,Timo Meier,LW,1,,27,,,,,,,,8.040
+NJ,Stefan Noesen,RW,3,,,,14-16,,,,,,2.680
+NJ,Ond?ej Palát,LW,3,,,,22,,20-22,16,,,2.680
+NJ,Brett Pesce,D,2,4-22,,,,,,,,,3.680
+NJ,Jonas Siegenthaler,D,3,,,,,6-...,...,...-16,,,2.453
+NJ,Tomáš Tatar,LW,2,,30-...,...-2,,,,,,,4.020
+NJ,Brian Dumoulin ( TRADE ),D,3,,,,,,6-...,...-x,,,-2.453
+NJ,Dennis Cholowski ( TRADE ),D,4,,,,,,7-...,...-x,,,-1.840
+NJ,Cody Glass ( TRADE ),RW,4,,,,,,7-...,...-x,,,-2.010
+NJ,Daniel Sprong ( TRADE ),RW,3,,,,,,7-...,...-x,,,-2.680
+NSH,Michael Bunting,LW,2,,,,,,6-11,,,,4.020
+NSH,Alexandre Carrier,D,2,,,10-17,,,,,,,3.680
+NSH,Andreas Englund,D,0,,,,,,,14,,,0.000
+NSH,Luke Evangelista,LW,3,,,,11-29,3-8,,,,,2.680
+NSH,Mark Jankowski,LW,4,31,,,21-...,"...-8 , 25-...",...-2,,,,2.010
+NSH,Roman Josi,D,1,,,12-19,,27-...,...,...-16,,,7.360
+NSH,Zachary L'Heureux,LW,5,,,,3-7,8-...,...-14,,,,1.608
+NSH,Jérémy Lauzon,D,3,,27-...,...-17,3-...,...,...,...-16,,,2.453
+NSH,Jonathan Marchessault,RW,2,,,,,,31-...,...-6,,,4.020
+NSH,Michael McCarron,C,4,,23-...,...-4,,,,,,,2.010
+NSH,Tommy Novak,C,2,,6-15,,3-4,,,,,,4.020
+NSH,Gustav Nyquist,RW,1,,,10,,,,,,,8.040
+NSH,Ryan O'Reilly,C,1,,,5-10,,,,,,,8.040
+NSH,Juuse Saros,G,1,10,,,31,,,,,,20.930
+NSH,Colton Sissons,C,3,,7,,,,31-...,...-16,,,2.680
+NSH,Tyson Smith,RW,4,,,23-...,...-18,,,,,,2.010
+NSH,Spencer Stastney,D,0,,,,,,,3,,,0.000
+NSH,Adam Wilsby,D,0,,,31-...,...-16,7-...,...,...-16,,,0.000
+NSH,Philip Tomasino ( TRADE ),RW,3,,25-...,...,...,...,...,...-x,,,2.680
+NSH,Justus Annunen ( TRADE ),G,2,,30-...,...,...,...,...,...-x,,,-10.465
+NSH,Scott Wedgewood ( TRADE ),G,2,,30-...,...,...,...,...,...-x,,,10.465
+NSH,Juuso Parssinen ( TRADE ),LW,5,,,28-...,...,...,...,...-x,,,1.608
+NSH,Justin Barron ( TRADE ),D,3,,,18-...,...,...,...,...-x,,,-2.453
+NSH,Alexandre Carrier ( TRADE ),D,2,,,18-...,...,...,...,...-x,,,3.680
+NSH,Mark Friedman ( TRADE ),D,4,,,,,7-...,...,...-x,,,-1.840
+NSH,Gustav Nyquist ( TRADE ),RW,1,,,,,,1-...,...-x,,,8.040
+NSH,Michael Bunting ( TRADE ),LW,2,,,,,,5-...,...-x,,,-4.020
+NSH,Tommy Novak ( TRADE ),C,2,,,,,,5-...,...-x,,,4.020
+NSH,Luke Schenn ( TRADE ),D,3,,,,,,5-...,...-x,,,2.453
+NSH,Mark Jankowski ( TRADE ),LW,4,,,,,,7-...,...-x,,,2.010
+NYI,Mathew Barzal,RW,1,,1-...,...-12,,2-...,...,...-17,,,8.040
+NYI,Adam Boqvist,D,0,,,,,,14-22,,,,0.000
+NYI,Noah Dobson,D,1,,,,24-...,...-25,,,,,7.360
+NYI,Anthony Duclair,LW,1,22-...,...,...-17,,1,,,,,8.040
+NYI,Hudson Fasching,RW,0,,,,9-...,...-4,24,,,,0.000
+NYI,Isaiah George,D,0,,,,5-11,,,,,,0.000
+NYI,Marcus Högberg,G,0,,,,28-...,...,...-8,,,,0.000
+NYI,Simon Holmström,RW,4,,,31-...,...-16,,,,,,2.010
+NYI,Bo Horvat,C,1,,,15,,,,,,,8.040
+NYI,Kyle MacLean,C,4,,,,,,9,,,,2.010
+NYI,Matt Martin,LW,0,,,,,25-...,...-4,,,,0.000
+NYI,Scott Mayfield,D,3,,,10,,2-8,,,,,2.453
+NYI,Jean?Gabriel Pageau,C,3,,29-30,,14,,,,,,2.680
+NYI,Adam Pelech,D,2,,3-...,...-12,,,16,17,,,3.680
+NYI,Ryan Pulock,D,2,,,,28-...,...-8,,17,,,3.680
+NYI,Mike Reilly,D,3,,3-...,...,...,...,...-4,,,,2.453
+NYI,Alexander Romanov,D,1,26-30,"3-16 , 25",,11-18,,18-20,15-17,,,7.360
+NYI,Ilya Sorokin,G,1,,,,11,,,10-12,,,20.930
+NYI,Maxim Tsyplakov,LW,2,,,,18-24,,,,,,4.020
+NYI,Semyon Varlamov,G,2,,,,11,,,,,,10.465
+NYI,Scott Perunovich ( TRADE ),D,4,,,,27-...,...,...,...-x,,,-1.840
+NYI,Oliver Kylington ( TRADE ),D,4,,,,,,7-...,...-x,,,-1.840
+NYI,Brock Nelson ( TRADE ),C,2,,,,,,7-...,...-x,,,4.020
+NYI,Calum Ritchie ( TRADE ),RW,5,,,,,,7-...,...-x,,,-1.608
+NYI,Dennis Cholowski ( TRADE ),D,4,,,,,,7-...,...-x,,,1.840
+NYR,Brett Berard,LW,0,,,2-8,,,,,,,0.000
+NYR,Filip Chytil,C,3,,17-29,,9-11,,,,,,2.680
+NYR,Adam Edström,C,0,,,,,2-...,...,...-17,,,0.000
+NYR,Adam Fox,D,1,,,,,28-...,...-13,,,,7.360
+NYR,Zac Jones,D,4,,23,,,,,,,,1.840
+NYR,Arthur Kaliyev,RW,0,,,,,,13-...,...-17,,,0.000
+NYR,Chris Kreider,LW,1,,25-29,,5-11,23-...,...-5,,,,8.040
+NYR,Ryan Lindgren,D,1,9-19,,,,,,,,,7.360
+NYR,K'Andre Miller,D,2,,,14-23,,,,7-9,,,3.680
+NYR,Artemi Panarin,LW,2,,,15-17,,,,,,,4.020
+NYR,Matt Rempe,D,4,,,22-...,...-7,,"20 , 28-...",...-5,,,1.840
+NYR,Braden Schneider,D,3,,,,,,,14-17,,,2.453
+NYR,Igor Shesterkin,G,1,,,,2-7,8,,,,,20.930
+NYR,Carson Soucy,D,2,,,,,,,17,,,3.680
+NYR,Urho Vaakanainen,D,4,,,6-15,,5-7,,,,,1.840
+NYR,Jimmy Vesey,LW,4,9-...,...-1,,,,,,,,2.010
+NYR,Urho Vaakanainen ( TRADE ),D,4,,,6-...,...,...,...,...-x,,,-1.840
+NYR,Jacob Trouba ( TRADE ),D,2,,,6-...,...,...,...,...-x,,,3.680
+NYR,Will Borgen ( TRADE ),D,3,,,18-...,...,...,...,...-x,,,-2.453
+NYR,Kaapo Kakko ( TRADE ),RW,3,,,18-...,...,...,...,...-x,,,2.680
+NYR,Filip Chytil ( TRADE ),C,3,,,,31-...,...,...,...-x,,,2.680
+NYR,J.T. Miller ( TRADE ),C,1,,,,31-...,...,...,...-x,,,-8.040
+NYR,Calvin de Haan ( TRADE ),D,3,,,,,,1-...,...-x,,,-2.453
+NYR,Ryan Lindgren ( TRADE ),D,1,,,,,,1-...,...-x,,,7.360
+NYR,Juuso Parssinen ( TRADE ),LW,5,,,,,,1-...,...-x,,,-1.608
+NYR,Jimmy Vesey ( TRADE ),LW,4,,,,,,1-...,...-x,,,2.010
+NYR,Carson Soucy ( TRADE ),D,2,,,,,,6-...,...-x,,,-3.680
+NYR,Nicolas Aubé-Kubel ( TRADE ),RW,5,,,,,,7-...,...-x,,,-1.608
+OTT,Michael Amadio,RW,3,,,22-...,...-14,,,,,,2.680
+OTT,Jacob Bernard-Docker,D,4,,,,7-...,...-26,,,,,1.840
+OTT,Thomas Chabot,D,2,,,,16,,,,,,3.680
+OTT,Nick Cousins,C,4,,,,26-...,...,...,...-11,,,2.010
+OTT,Anton Forsberg,G,2,,,28-29,,,,,,,10.465
+OTT,Noah Gregor,LW,4,,16-25,,11-...,...-8,,,,,2.010
+OTT,Ridly Greig,LW,2,14-19,,,,,,13,,,4.020
+OTT,Travis Hamonic,D,3,,,,7-23,,10-13,,,,2.453
+OTT,Hayden Hodgson,RW,0,,,,,,,15-17,,,0.000
+OTT,Nick Jensen,D,2,,,,25-...,...-3,15-22,,,,3.680
+OTT,Tyler Kleven,D,3,,,,,,1-5,,,,2.453
+OTT,Nikolas Matinpalo,D,0,,,5,,,,,,,0.000
+OTT,Joshua Norris,C,2,,,,23-25,3-26,,,,,4.020
+OTT,David Perron,LW,3,,25-...,...,...-21,,,,,,2.680
+OTT,Shane Pinto,C,3,25-...,...-9,,,6-26,,,,,2.680
+OTT,Magnus Reinhardt,RW,0,,,,12-26,,,,,,0.000
+OTT,Jake Sanderson,D,1,,,,23,,,,,,7.360
+OTT,Brady Tkachuk,LW,1,,,,,22-26,,1-15,,,8.040
+OTT,Linus Ullmark,G,1,14-22,,28-...,...,...-1,,,,,20.930
+OTT,Artem Zub,D,1,17-...,"...-5 , 25-...",...-29,,,,,,,7.360
+OTT,Jacob Bernard-Docker ( TRADE ),D,4,,,,,,7-...,...-x,,,1.840
+OTT,Dylan Cozens ( TRADE ),C,2,,,,,,7-...,...-x,,,-4.020
+OTT,Dennis Gilbert ( TRADE ),D,4,,,,,,7-...,...-x,,,-1.840
+OTT,Josh Norris ( TRADE ),C,2,,,,,,7-...,...-x,,,4.020
+OTT,Noah Gregor ( TRADE ),LW,4,,,,,,7-...,...-x,,,2.010
+OTT,Fabian Zetterlund ( TRADE ),RW,2,,,,,,7-...,...-x,,,-4.020
+PHI,Emil Andrae,D,0,,18-20,,,,,,,,0.000
+PHI,Sean Couturier,C,1,,14,,27,,,,,,8.040
+PHI,Nicolas Deslauriers,LW,5,,11-...,...,...,...-2,,,,,1.608
+PHI,Jamie Drysdale,D,2,,11-...,...-7,,,,,,,3.680
+PHI,Samuel Ersson,G,1,,"5-7 , 14-...",...-7,2-7,,,,,,20.930
+PHI,Garnet Hathaway,RW,4,,,,,,1-29,,,,2.010
+PHI,Aleksei Kolosov,G,0,,7-11,,,,,,,,0.000
+PHI,Ryan Poehling,C,4,,,,18-...,...-8,,,,,2.010
+PHI,Rasmus Ristolainen,D,3,,,,,4-8,13-...,...-17,,,2.453
+PHI,Nick Seeler,D,2,11-19,,,,,,,,,3.680
+PHI,Owen Tippett,LW,2,,,,30-...,...-8,,,,,4.020
+PHI,Cameron York,D,1,26-...,...-20,,,,,,,,7.360
+PHI,Egor Zamula,D,3,,,,24-...,...-8,,,,,2.453
+PHI,Joel Farabee ( TRADE ),LW,3,,,,31-...,...,...,...-x,,,2.680
+PHI,Morgan Frost ( TRADE ),C,2,,,,31-...,...,...,...-x,,,4.020
+PHI,Andrei Kuzmenko ( TRADE ),RW,1,,,,31-...,...,...,...-x,,,-8.040
+PHI,Erik Johnson ( TRADE ),D,4,,,,,,7-...,...-x,,,1.840
+PHI,Andrei Kuzmenko ( TRADE ),RW,1,,,,,,7-...,...-x,,,8.040
+PHI,Scott Laughton ( TRADE ),LW,4,,,,,,7-...,...-x,,,2.010
+PIT,Noel Acciari,LW,4,,,,,,,11-17,,,2.010
+PIT,Emil Bemström,RW,0,,,,,,18-23,,,,0.000
+PIT,Michael Bunting,LW,2,,,,12,27-...,...-4,,,,4.020
+PIT,Sidney Crosby,C,1,,,,,7-8,,,,,8.040
+PIT,Cody Glass,RW,4,26,8-30,,,,,,,,2.010
+PIT,Kevin Hayes,C,5,,7-22,,,,,17,,,1.608
+PIT,Boko Imama,LW,0,,,,,8-25,27-...,...-17,,,0.000
+PIT,Pierre-Olivier Joseph,D,5,,,,18,,2-...,...-17,,,1.472
+PIT,Kris Letang,D,2,,15-19,31-...,"...-3 , 17",,,17,,,3.680
+PIT,Blake Lizotte,C,4,9-29,15-23,,23-27,,,8-17,,,2.010
+PIT,Evgeni Malkin,C,2,,,,"7-12 , 27-...",...-8,25-...,...-3,,,4.020
+PIT,Rutger McGroarty,LW,3,,,,,,,11-17,,,2.680
+PIT,Alex Nedeljkovic,D,3,9-16,,,,,,,,,2.453
+PIT,Matt Nieto,LW,5,9-...,...-13,,,,,11-17,,,1.608
+PIT,Thomas Novak,C,2,,,,,,11-...,...-17,,,4.020
+PIT,Marcus Pettersson,D,1,,,17-29,,,,,,,7.360
+PIT,Owen Pickering,D,0,,27-29,23-31,,,,,,,0.000
+PIT,Bryan Rust,RW,1,"9-10 , 29-...",...-7,,25,8-23,,,,,8.040
+PIT,Ryan Shea,D,4,,,,,,11-25,,,,1.840
+PIT,Philip Tomasino,RW,3,,,7,5-11,,,6-11,,,2.680
+PIT,Lars Eller ( TRADE ),C,3,,12-...,...,...,...,...,...-x,,,2.680
+PIT,Philip Tomasino ( TRADE ),RW,3,,25-...,...,...,...,...,...-x,,,-2.680
+PIT,Pierre-Olivier Joseph ( TRADE ),D,5,,,18-...,...,...,...,...-x,,,-1.472
+PIT,Vincent Desharnais ( TRADE ),D,3,,,,31-...,...,...,...-x,,,-2.453
+PIT,Danton Heinen ( TRADE ),LW,1,,,,31-...,...,...,...-x,,,-8.040
+PIT,Drew O`Connor ( TRADE ),LW,1,,,,31-...,...,...,...-x,,,8.040
+PIT,Marcus Pettersson ( TRADE ),D,1,,,,31-...,...,...,...-x,,,7.360
+PIT,Michael Bunting ( TRADE ),LW,2,,,,,,5-...,...-x,,,4.020
+PIT,Tommy Novak ( TRADE ),C,2,,,,,,5-...,...-x,,,-4.020
+PIT,Luke Schenn ( TRADE ),D,3,,,,,,5-...,...-x,,,-2.453
+PIT,Vincent Desharnais ( TRADE ),D,3,,,,,,5-...,...-x,,,2.453
+PIT,Cody Glass ( TRADE ),RW,4,,,,,,7-...,...-x,,,2.010
+PIT,Connor Dewar ( TRADE ),LW,5,,,,,,7-...,...-x,,,-1.608
+PIT,Conor Timmins ( TRADE ),D,3,,,,,,7-...,...-x,,,-2.453
+PIT,Luke Schenn ( TRADE ),D,3,,,,,,7-...,...-x,,,2.453
+PIT,Anthony Beauvillier ( TRADE ),RW,2,,,,,,7-...,...-x,,,4.020
+SEA,André Burakovsky,RW,2,,,28,,,,,,,4.020
+SEA,Joey Daccord,G,2,,,,,,,,,,10.465
+SEA,Vince Dunn,D,1,"13 , 19-...",...-29,,,,,,,,7.360
+SEA,Jordan Eberle,RW,1,,16-...,...,...,...-8,,,,,8.040
+SEA,Ryker Evans,D,3,,,3-5,30-...,...-8,,7,,,2.453
+SEA,Yanni Gourde,C,4,,,"6 , 12-17",4-...,...,...-1,,,,2.010
+SEA,Philipp Grubauer,G,1,,8-12,,,,,8,,,20.930
+SEA,Jaden Schwartz,LW,2,,,,,,,2,,,4.020
+SEA,Chandler Stephenson,C,2,,30,,,,22-27,,,,4.020
+SEA,Brandon Tanev,RW,4,,,22,16,,,,,,2.010
+SEA,Eeli Tolvanen,LW,3,,,,,,,2,,,2.680
+SEA,Daniel Sprong ( TRADE ),RW,3,,8-...,...,...,...,...,...-x,,,-2.680
+SEA,Will Borgen ( TRADE ),D,3,,,18-...,...,...,...,...-x,,,2.453
+SEA,Kaapo Kakko ( TRADE ),RW,3,,,18-...,...,...,...,...-x,,,-2.680
+SEA,Oliver Bjorkstrand ( TRADE ),RW,3,,,,,,5-...,...-x,,,2.680
+SEA,Michael Eyssimont ( TRADE ),RW,5,,,,,,5-...,...-x,,,-1.608
+SEA,Yanni Gourde ( TRADE ),C,4,,,,,,5-...,...-x,,,2.010
+SEA,Daniel Sprong ( TRADE ),RW,3,,,,,,7-...,...-x,,,2.680
+SEA,Brandon Tanev ( TRADE ),RW,4,,,,,,7-...,...-x,,,2.010
+SJ,Macklin Celebrini,C,1,12-...,...-2,,,,,,,,8.040
+SJ,Logan Couture,C,2,10-...,...,...,...,...,...,...-16,,,4.020
+SJ,Ty Dellandrea,RW,4,28-...,...-2,,25-...,...-4,,,,,2.010
+SJ,Vincent Desharnais,D,3,,,,,,29-...,...-16,,,2.453
+SJ,William Eklund,LW,1,18,,27-...,...-2,,,,,,8.040
+SJ,Mario Ferraro,D,2,,,,,,,11-16,,,3.680
+SJ,Alexandar Georgiev,G,1,,,,,,,3,,,20.930
+SJ,Barclay Goodrow,RW,3,,29-...,...-7,,,,,,,2.680
+SJ,Carl Grundstrom,RW,5,,,31-...,...-10,,,,,,1.608
+SJ,Klim Kostin,LW,5,,,14-23,11-...,...-6,,14-16,,,1.608
+SJ,Nikolai Kovalenko,RW,0,,,,10-20,4-...,...-4,,,,0.000
+SJ,Timothy Liljegren,D,4,,,,18,24,,,,,1.840
+SJ,Filip Lund,LW,0,,,,,,,13,,,0.000
+SJ,Shakir Mukhamadullin,D,0,,,,,,,3-16,,,0.000
+SJ,Zack Ostapchuk,C,0,,,,,,,14-16,,,0.000
+SJ,Jan Rutta,D,2,,,,25-...,...,...,"...-9 , 14",,,3.680
+SJ,Jimmy Schuldt,D,0,,,,,,30-...,...-5,,,0.000
+SJ,Givani Smith,LW,6,10,,,,,,,,,1.340
+SJ,Will Smith,C,3,,,7-12,,,,,,,2.680
+SJ,Nico Sturm,C,5,,16-23,,"4-10 , 21-...",...-8,,,,,1.608
+SJ,Jack Thompson,D,0,,,,,,,14-16,,,0.000
+SJ,Henry Thrun,D,4,,,,,,"1-6 , 11-...",...-1,,,1.840
+SJ,Tyler Toffoli,RW,1,,,,18-21,,,7,,,8.040
+SJ,Vitek Vanecek,G,2,,,,,,,,,,10.465
+SJ,Marc-Édouard Vlasic,D,3,10-...,...,...-31,20,,20-29,,,,2.453
+SJ,Jake Walman,D,3,,7-14,23-...,...-10,,,,,,2.453
+SJ,Alexander Wennberg,C,4,,,,"11 , 30-...",...-8,,,,,2.010
+SJ,Timothy Liljegren ( TRADE ),D,4,30-...,...,...,...,...,...,...-x,,,-1.840
+SJ,Mackenzie Blackwood ( TRADE ),G,1,,,9-...,...,...,...,...-x,,,20.930
+SJ,Alexandar Georgiev ( TRADE ),G,1,,,9-...,...,...,...,...-x,,,-20.930
+SJ,Givani Smith ( TRADE ),C,5,,,9-...,...,...,...,...-x,,,1.608
+SJ,Cody Ceci ( TRADE ),D,1,,,,,1-...,...,...-x,,,7.360
+SJ,Mikael Granlund ( TRADE ),LW,2,,,,,1-...,...,...-x,,,4.020
+SJ,Vitek Vanecek ( TRADE ),C,5,,,,,,5-...,...-x,,,1.608
+SJ,Vincent Desharnais ( TRADE ),D,3,,,,,,5-...,...-x,,,-2.453
+SJ,Nico Sturm ( TRADE ),G,2,,,,,,,,,,10.465
+SJ,Jake Walman ( TRADE ),D,1,,,,,,6-...,...-x,,,7.360
+SJ,Luke Kunin ( TRADE ),LW,3,,,,,,7-...,...-x,,,2.680
+SJ,Noah Gregor ( TRADE ),LW,4,,,,,,7-...,...-x,,,-2.010
+SJ,Fabian Zetterlund ( TRADE ),RW,2,,,,,,7-...,...-x,,,4.020
+STL,Philip Broberg,D,2,,5-27,19,,,,,,,3.680
+STL,Pavel Buchnevich,C,2,,30-...,...-3,,,22-27,,,,4.020
+STL,Radek Faksa,C,3,,,"12-19 , 23-...",...-7,,,,,,2.680
+STL,Justin Faulk,D,2,,,3-5,3-4,,,,,,3.680
+STL,Dylan Holloway,LW,1,,,,,,,5-15,,,8.040
+STL,Mathieu Joseph,LW,3,29-...,...-9,,,4,,,,,2.680
+STL,Pierre-Olivier Joseph,D,5,,16-19,,,,,,,,1.472
+STL,Kasperi Kapanen,RW,3,31-...,...-7,,,,,,,,2.680
+STL,Nick Leddy,D,1,17-...,...,...,...,...-2,,,,,7.360
+STL,Colton Parayko,D,1,,,,31,,7-...,...-9,,,7.360
+STL,Oskar Sundqvist,C,4,8-22,,,3,,,,,,2.010
+STL,Alexandre Texier,LW,2,10-19,,27,,6-25,,5-12,,,4.020
+STL,Robert Thomas,C,1,24-...,...-17,,,,,,,,8.040
+STL,Alexey Toropchenko,LW,4,19-22,,,,,,,,,2.010
+STL,Matthew Tucker,D,0,,,,,4-8,,,,,0.000
+STL,Cam Fowler ( TRADE ),D,1,,,14-...,...,...,...,...-x,,,-7.360
+STL,Pierre-Olivier Joseph ( TRADE ),D,5,,,18-...,...,...,...,...-x,,,1.472
+STL,Scott Perunovich ( TRADE ),D,4,,,,27-...,...,...,...-x,,,1.840
+TB,Oliver Bjorkstrand,RW,3,,,,,,,13-17,,,2.680
+TB,Erik ?ernak,D,2,,,10-12,18-24,,,,,,3.680
+TB,Mitchell Chaffee,RW,4,,27-...,...-5,,,,17,,,2.010
+TB,Anthony Cirelli,C,2,,,10,,6,,,,,4.020
+TB,Michael Eyssimont,RW,5,11,,28,,,,,,,1.608
+TB,Conor Geekie,LW,3,,,23,,,,,,,2.680
+TB,Luke Glendening,C,4,,,,,,,11-17,,,2.010
+TB,Jake Guentzel,LW,1,,,29,,,,,,,8.040
+TB,Victor Hedman,D,1,,,12-14,,,8,,,,7.360
+TB,Jonas Johansson,G,2,,,,,,,,,,10.465
+TB,Nikita Kucherov,RW,1,,30-...,...-5,,9,13,,,,8.040
+TB,Emil Lilleberg,D,3,,,,28-30,,,,,,2.453
+TB,J.J. Moser,D,0,,,14-...,...,...-8,,,,,0.000
+TB,Nick Paul,C,3,,21-30,,,,,,,,2.680
+TB,Brayden Point,C,1,,5-16,,,,,,,,8.040
+TB,Oliver Bjorkstrand ( TRADE ),RW,3,,,,,,5-...,...-x,,,-2.680
+TB,Michael Eyssimont ( TRADE ),RW,5,,,,,,5-...,...-x,,,1.608
+TB,Yanni Gourde ( TRADE ),C,4,,,,,,5-...,...-x,,,-2.010
+TOR,Connor Dewar,LW,5,9-...,...-5,,22-...,...-28,,,,,1.608
+TOR,Max Domi,LW,2,,20-...,...-7,,,,,,,4.020
+TOR,Oliver Ekman-Larsson,D,2,,,31,,,,12-17,,,3.680
+TOR,Jani Hakanpää,D,3,9-...,"...-12 , 20-...",...,...,...,...,...-17,,,2.453
+TOR,Pontus Holmberg,C,3,,,31-...,...-5,,,,,,2.680
+TOR,Calle Järnkrok,RW,4,9-...,...,...,...,...,...-2,,,,2.010
+TOR,David Kämpf,C,4,,20-...,...-15,,,,5-17,,,2.010
+TOR,Matthew Knies,LW,1,,24-27,,25-29,,,,,,8.040
+TOR,Steven Lorentz,LW,4,,,,,,2-3,,,,2.010
+TOR,Mitchell Marner,RW,1,,,,,4,,,,,8.040
+TOR,Auston Matthews,C,1,,5-27,21-...,...-2,,,,,,8.040
+TOR,Jake McCabe,D,2,,,2-10,9-14,,,5-17,,,3.680
+TOR,Bobby McMann,C,5,,30-...,...-12,,,,,,,1.608
+TOR,Max Pacioretty,LW,3,24,12-...,...-6,20-25,22-...,...,...-17,,,2.680
+TOR,Ryan Reaves,RW,4,,20-...,...-2,,,,,,,2.010
+TOR,Anthony Stolarz,G,2,,,,,,,,,,10.465
+TOR,Chris Tanev,D,1,,,23,,28-...,...-10,,,,7.360
+TOR,John Tavares,C,2,12,,,16-29,,,,,,4.020
+TOR,Conor Timmins,D,4,,,,,6-8,,,,,1.840
+TOR,Joseph Woll,G,1,9-22,,,,,,,,,20.930
+TOR,Timothy Liljegren ( TRADE ),D,4,30-...,...,...,...,...,...,...-x,,,1.840
+TOR,Brandon Carlo ( TRADE ),D,2,,,,,,7-...,...-x,,,-3.680
+TOR,Scott Laughton ( TRADE ),LW,4,,,,,,7-...,...-x,,,-2.010
+TOR,Connor Dewar ( TRADE ),LW,5,,,,,,7-...,...-x,,,1.608
+TOR,Conor Timmins ( TRADE ),D,3,,,,,,7-...,...-x,,,2.453
+UTAH,Nick Bjugstad,C,4,8-24,,,,,6-12,,,,2.010
+UTAH,Robert Bortuzzo,D,4,,,12-31,4-...,...,...-28,,,,1.840
+UTAH,Michael Carcone,LW,4,,,,,27-...,...-1,,,,2.010
+UTAH,Logan Cooley,C,2,,,,31-...,...-22,,,,,4.020
+UTAH,Sean Durzi,D,2,16-...,...,...,...,...-9,,,,,3.680
+UTAH,Dylan Guenther,RW,2,,,,10-...,...-2,,,,,4.020
+UTAH,Connor Ingram,G,1,,21-...,...,...-8,,,,,,20.930
+UTAH,Clayton Keller,LW,1,,,31,,,,,,,8.040
+UTAH,Alexander Kerfoot,C,3,,,,,,,8,,,2.680
+UTAH,Maveric Lamoureux,D,0,,29-...,...,...-11,,,,,,0.000
+UTAH,Olli Määttä,D,3,,,,,,30-...,...-1,,,2.453
+UTAH,Matias Maccelli,RW,3,,,,2,,,,,,2.680
+UTAH,John Marino,D,1,8-...,...,...,...-11,,,8-15,,,7.360
+UTAH,Liam O'Brien,LW,5,,,,,,16-...,...-12,,,1.608
+UTAH,Mikhail Sergachev,D,1,,,,18-26,,,,,,7.360
+UTAH,Olli Määttä ( TRADE ),D,3,29-...,...,...,...,...,...,...-x,,,-2.453
+VAN,Nils Åman,C,5,,,,,,,5-16,,,1.608
+VAN,Brock Boeser,RW,1,,9-23,,,,,,,,8.040
+VAN,Filip Chytil,C,3,,,,,,16-...,...-16,,,2.680
+VAN,Thatcher Demko,G,1,9-...,...,...-3,3-6,22-...,...-22,12-16,,,20.930
+VAN,Derek Forbort,D,3,,5-...,"...-10 , 14-18",,,,14-16,,,2.453
+VAN,Conor Garland,RW,2,,,,,,18,,,,4.020
+VAN,Nils Höglander,LW,3,,,,,,24-...,...-5,,,2.680
+VAN,Filip Hronek,D,1,,29-...,...,...-11,,,,,,7.360
+VAN,Quinn Hughes,D,1,,,28-...,...-3,2-23,5-11,,,,7.360
+VAN,Dakota Joshua,LW,4,9-...,...-12,,6-27,,,,,,2.010
+VAN,Noah Juulsen,D,4,,,,16-27,22-...,...,...-16,,,1.840
+VAN,Kevin Lankinen,G,2,,,,,,,,,,10.465
+VAN,Tyler Myers,D,2,,,,21-25,,12,5-16,,,3.680
+VAN,Elias Pettersson,C,2,,,28-...,...-8,,24-...,...-16,,,4.020
+VAN,Max Sasson,C,0,,,,,,,14-16,,,0.000
+VAN,Kiefer Sherwood,RW,4,,,,25-31,,,,,,2.010
+VAN,Pius Suter,C,3,9,,,,,,,,,2.680
+VAN,Daniel Sprong ( TRADE ),RW,3,,8-...,...,...,...,...,...-x,,,2.680
+VAN,Filip Chytil ( TRADE ),C,3,,,,31-...,...,...,...-x,,,-2.680
+VAN,J.T. Miller ( TRADE ),C,1,,,,31-...,...,...,...-x,,,8.040
+VAN,Vincent Desharnais ( TRADE ),D,3,,,,31-...,...,...,...-x,,,2.453
+VAN,Danton Heinen ( TRADE ),LW,1,,,,31-...,...,...,...-x,,,8.040
+VAN,Drew O`Connor ( TRADE ),LW,1,,,,31-...,...,...,...-x,,,-8.040
+VAN,Marcus Pettersson ( TRADE ),D,1,,,,31-...,...,...,...-x,,,-7.360
+VAN,Mark Friedman ( TRADE ),D,4,,,,,7-...,...,...-x,,,1.840
+VAN,Carson Soucy ( TRADE ),D,2,,,,,,6-...,...-x,,,3.680
+VGK,Ivan Barbashev,LW,1,,,19-...,...-9,,,,,,8.040
+VGK,Jack Eichel,C,1,,,,12,,,8-15,,,8.040
+VGK,Nicolas Hague,D,2,9-11,13-20,,,,,8-12,,,3.680
+VGK,Tomáš Hertl,C,3,,,,,,25-...,...-8,,,2.680
+VGK,Brett Howden,C,4,,,,23,,,,,,2.010
+VGK,Ben Hutton,D,4,,20-...,...-23,,,,,,,1.840
+VGK,William Karlsson,C,2,9-25,,,23-...,...,...-16,,,,4.020
+VGK,Raphael Lavoie,RW,5,,,,,4,7-23,,,,1.608
+VGK,Victor Olofsson,LW,3,17-...,...-29,,4,,7,10-12,,,2.680
+VGK,Tanner Pearson,LW,4,,,,,4-8,,,,,2.010
+VGK,Alex Pietrangelo,D,1,,21-25,,,,25-...,"...-1 , 8-15",,,7.360
+VGK,Nicolas Roy,RW,4,,,19-...,...-11,,,,,,2.010
+VGK,Ilya Samsonov,G,2,,,,,,,,,,10.465
+VGK,Cole Schwindt,C,5,,,,20-...,...,...-5,,,,1.608
+VGK,Mark Stone,RW,1,,8-...,...-4,,,,,,,8.040
+VGK,Shea Theodore,D,1,22,,,,22-...,...-23,,,,7.360
+VGK,Zach Whitecloud,D,3,,25-...,...-6,,,,,,,2.453
+WPG,Mason Appleton,RW,3,,,30-...,...-20,,,,,,2.680
+WPG,Morgan Barron,LW,4,,,,30-...,...-27,,,,,2.010
+WPG,Nikolaj Ehlers,RW,2,,,1-17,,,,"5-7 , 13-16",,,4.020
+WPG,Haydn Fleury,D,4,,,28-...,...-20,,,,,,1.840
+WPG,Erik Gustafsson,C,5,9-18,,12-18,,,,,,,1.608
+WPG,Ville Heinola,D,3,9-...,...-16,,,,,,,,2.453
+WPG,Rasmus Kupari,C,4,,,,,,"6-9 , 28-...",...-16,,,2.010
+WPG,Adam Lowry,C,3,,,,22-...,...-7,,,,,2.680
+WPG,Colin Miller,D,3,,,,7-16,,,7,,,2.453
+WPG,Josh Morrissey,D,1,,,,,22,,,,,7.360
+WPG,Vladislav Namestnikov,C,2,,,,11-18,,,,,,4.020
+WPG,Neal Pionk,D,2,,,,,,14-...,...-7,,,3.680
+WPG,Dylan Samberg,D,2,,25-...,...,...-7,,,,,,3.680
+WPG,Luke Schenn,D,3,,,,,,,1,,,2.453
+WPG,Logan Stanley,D,4,9-18,12-27,21-23,,,,,,,1.840
+WPG,Gabriel Vilardi,RW,1,,,,,,25-...,...-16,,,8.040
+WPG,Isaak Phillips ( TRADE ),D,4,,,,15-...,...,...,...-x,,,-1.840
+WPG,Chris Driedger ( TRADE ),G,2,,,,,,6-...,...-x,,,-10.465
+WPG,Kaapo Kahkonen ( TRADE ),G,2,,,,,,6-...,...-x,,,10.465
+WPG,Luke Schenn ( TRADE ),D,3,,,,,,7-...,...-x,,,-2.453
+WPG,Brandon Tanev ( TRADE ),RW,4,,,,,,7-...,...-x,,,-2.010
+WSH,Jakob Chychrun,D,1,31-...,...-8,,,,,10-12,,,7.360
+WSH,Lars Eller,C,3,,,20-28,,,,,,,2.680
+WSH,Charlie Lindgren,G,1,,,,11-16,,,,,,20.930
+WSH,Andrew Mangiapane,RW,1,,,16,,,,,,,8.040
+WSH,Sonny Milano,LW,3,,8-...,...,...,...,...,...-17,,,2.680
+WSH,T.J. Oshie,RW,2,12-...,...,...,...,...,...,...-17,,,4.020
+WSH,Alex Ovechkin,LW,1,,21-...,...-23,,,,,,,8.040
+WSH,Aliaksei Protas,RW,4,,,,,,,6-17,,,2.010
+WSH,Matt Roy,D,2,15-...,...-3,,,,,,,,3.680
+WSH,Logan Thompson,G,2,,,,,,,4-17,,,10.465
+WSH,Tom Wilson,RW,3,,,,,27,,,,,2.680
+WSH,Lars Eller ( TRADE ),C,3,,12-...,...,...,...,...,...-x,,,-2.680
+WSH,Anthony Beauvillier ( TRADE ),RW,2,,,,,,7-...,...-x,,,-4.020

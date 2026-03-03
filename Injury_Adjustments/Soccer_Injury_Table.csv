@@ -1,0 +1,478 @@
+TEAM,PLAYER,POSITION,DEPTH,AUG ( 8 ),SEP ( 9 ),OCT ( 10 ),NOV ( 11 ),DEC ( 12 ),JAN ( 1 ),FEB ( 2 ),MAR ( 3 ),APR ( 4 ),MAY ( 5 ),CALC_VALUE
+ARS,Gabriel Jesus,ST,1,1-...,...-20,,,,12-...,...,...,...,...-x,13.250
+ARS,Gabriel Magalhaes,CB,1,,,,,,,,,1-...,...-x,9.950
+ARS,Thomas Partey,DM,1,,,,4-...,...-15,,,,,,8.420
+ARS,Bukayo Saka,WM,1,,,,,21-...,...,...,...,...-9,,12.230
+ARS,William Saliba,CB,1,,,,,,,,,,18-x,9.950
+ARS,Jurrien Timber,FB,1,14-...,...,...,...,...,...,...,...,...,...-x,10.060
+ARS,Takekiro Tomiyasu,FB,2,7-...,...,...,...,...,...,...,...,...,...-x,5.030
+ARS,Fábio Vieira,CM,3,,,,,,12-...,...-20,,,,2.810
+ARS,David Raya ( Acquired ),GK,1,1-...,,,,,,,,,,-6.780
+ARS,Matheus Nunes ( Acquired ),GK,1,30-...,...,...,...,...,...,...,...,...,...-x,-6.780
+ARS,Marquinhos ( Loaned ),WM,3,,,,,,1-...,...,...,...,...-x,4.080
+ARS,Lino Sousa ( Loaned ),CB,3,,,,,,25-...,...,...,...,...-x,3.320
+AVL,Leon Bailey,WM,1,,,,,17-...,...,...-3,,,,12.230
+AVL,Emiliano Buendía,ST,2,1-...,...,...,...,...,...,...,...,...,...-x,6.620
+AVL,Diego Carlos,CB,2,,,,,10-...,...-20,,,,,4.980
+AVL,Matty Cash,FB,1,,,,,28-...,...,...-3,,,,10.060
+AVL,Lucas Digne,FB,1,,,,,,,7-...,...-3,,,10.060
+AVL,Jhon Durán,ST,2,,,,,9-...,...-30,,,,,6.620
+AVL,Boubacar Kamara,DM,1,,,,,17-...,...,...,...,...,...-x,8.420
+AVL,Ezri Konsa,CB,1,,,,,,,,2-...,...-1,,9.950
+AVL,Douglas Luiz,CM,1,,,,,,,,,,5-x,8.420
+AVL,Tyrone Mings,CB,2,1-...,...,...,...,...,...,...,...,...,...-x,4.980
+AVL,Álex Moreno,FB,2,,,,1-...,...-5,,,,,,5.030
+AVL,Jacob Ramsey,WM,2,,,8-...,...,...-1,,10-...,...-10,,5-x,6.110
+AVL,Youri Tielemans,CM,2,,,,,,30-...,...-25,,,,4.210
+AVL,Pau Torres,CB,1,,16-...,...-20,,,,,,,,9.950
+AVL,Nicolò Zaniolo,ST,2,,,,,23-...,...-14,,,,,6.620
+AVL,Morgan Rogers ( Acquired ),ST,2,,,,,,31-...,...,...,...,...-x,-6.620
+AVL,Kosta Nedeljkovic ( Acquired ),FB,3,,,,,,25-...,...,...,...,...-x,-3.350
+AVL,Lino Sousa ( Acquired ),CB,3,,,,,,25-...,...,...,...,...-x,-3.320
+AVL,Leander Dendoncker ( Loaned ),DM,2,,,,,,7-...,...,...,...,...-x,4.210
+BHA,Lewis Dunk,CB,1,,,1-...,...-11,,14-...,...-18,,7-...,...-x,9.950
+BHA,Pervis Estupiñán,FB,1,,1-...,...-24,,9-...,...-30,,,2-...,...-19,10.060
+BHA,Evan Ferguson,ST,2,,,,12-...,...-1,14-...,...-3,,6-...,...-x,6.620
+BHA,Jack Hinshelwood,CM,3,,,,,28-...,...,...,...-15,,,2.810
+BHA,Tariq Lamptey,FB,2,12-...,...-30,,,5-...,...-15,,,,,5.030
+BHA,Solly March,WM,1,,,21-...,...,...,...,...,...,...,...-19,12.230
+BHA,James Milner,CM,2,,17-...,...-18,1-20,3-...,...-10,1-25,17-...,...,...-x,4.210
+BHA,Kaoru Mitoma,WM,1,,,,,,22-...,...-28,3-...,...,...-x,12.230
+BHA,Georginio Rutter,ST,1,,,,,,30-...,...-10,10-...,...,...-x,13.250
+BHA,Joel Veltman,FB,1,,,,6-...,...-2,,10-...,...-1,,5-x,10.060
+BHA,Adam Webster,CB,2,6-...,...-10,,25-...,...-15,2-22,,,14-...,...-x,4.980
+BHA,Danny Welbeck,ST,2,,,8-...,...-5,,,,10-...,...-1,,6.620
+BHA,Jeremy Sarmiento ( Loaned ),WM,2,,,,,,11-...,...,...,...,...-x,6.110
+BHA,Valentin Barco ( Acquired ),FB,3,,,,,,20-...,...,...,...,...-x,-3.350
+BOU,Tyler Adams,FB,2,24-...,...,...,...,...,...,...,...,...,...-x,5.030
+BOU,Ryn Christie,CM,1,,,,,,,10-24,,,,8.420
+BOU,Ryan Fredericks,FB,3,,5-...,...,...,...-1,,,,,,3.350
+BOU,Lloyd Kelly,CB,2,,,15-...,...-25,,,,,,,4.980
+BOU,Dango Ouattara,WM,2,,,,,,,12-...,...-9,,,6.110
+BOU,Alex Scott,CM,2,,15-...,...,...,...,...-27,,,22-...,...-19,4.210
+BOU,Antoine Semenyo,ST,2,,,,,,,,18-...,...-6,,6.620
+BOU,Luis Sinisterra,WM,1,,,,,,,17-...,...-13,,,12.230
+BOU,Dominic Solanke,ST,1,,,21-...,...,...-3,,,,,,13.250
+BOU,Matheus Nunes ( Loaned ),GK,1,30-...,...,...,...,...,...,...,...,...,...-x,6.780
+BOU,Enes Ünal ( Acquired ),ST,1,,,,,,20-...,...,...,...,...-x,-13.250
+BOU,Kieffer Moore ( Loaned ),ST,2,,,,,,23-...,...,...,...,...-x,6.620
+BOU,David Brooks ( Loaned ),CM,2,,,,,,31-...,...,...,...,...-x,4.210
+BRE,Kristoffer Ajer,CB,1,,,,,,,10-...,...-18,,,6.570
+BRE,Shandon Baptiste,CM,3,,,,,,12-...,...,...-1,,,1.850
+BRE,Fábio Carvalho,ST,2,,,,,,,,,,10-x,13.250
+BRE,Josh Dasilva,CM,3,,,,,,31-...,...,...,...,...-x,1.850
+BRE,Rico Henry,FB,1,,24-...,...,...,...,...,...,...,...,...-19,10.060
+BRE,Aaron Hickey,FB,1,,,29-...,...,...,...,...,...,...-15,,10.060
+BRE,Vitaly Janelt,CM,1,,,,,,,,,,1-x,5.550
+BRE,Keane Lewis-Potter,WM,3,,,,,23-...,...-15,,,,,8.150
+BRE,Ben Mee,CB,2,1-...,...,"...-21 , 29-...",...,"...-10 , 17-...",...-20,26-...,...,...,...-x,3.280
+BRE,Kevin Schade,WM,2,5-...,...,...-21,,,,,,,,12.230
+BRE,Igor Thiago,ST,2,,,,,10-...,...,...,...,...-20,,13.250
+BRE,Ivan Toney,ST,1,1-...,...,...,...,...,...-16,,,,,26.490
+BRE,David Raya ( Loaned ),GK,1,1-...,...,...,...,...,...,...,...,...,...-x,6.780
+BRE,Sergio Reguilón ( Acquired ),FB,2,,,,,,30-...,...,...,...,...-x,-5.030
+BUR,Ameen Al-Dakhil,CB,2,,,,,10-...,...,...,...,...,...-x,4.980
+BUR,Jordan Beyer,CB,1,,,,11-...,...,...,...,...-10,2-...,...-x,9.950
+BUR,Jack Cork,DM,3,,,,,,1-20,,,,,2.810
+BUR,Hannes Delcroix,FB,3,,2-30,,,,,,,,,3.350
+BUR,Lyle Foster,ST,1,,,23-...,...-4,,,,,,,13.250
+BUR,Luca Koleosho,WM,1,,,,25-...,...,...,...,...-20,20-...,...-x,12.230
+BUR,Aaron Ramsey,CM,2,,18-...,...,...,...,...-15,3-...,...-30,13-...,...-19,4.210
+BUR,Nathan Redmond,WM,2,,,,,5-...,...,...,...,...,...-x,6.110
+BUR,David Datro Fofana ( Acquired ),ST,1,,,,,,15-...,...,...,...,...-x,-13.250
+BUR,Maxime Esteve ( Acquired ),CB,2,,,,,,30-...,...,...,...,...-x,-4.980
+BUR,Anass Zaroury ( Loaned ),WM,2,,,,,,30-...,...,...,...,...-x,6.110
+BUR,Lorenz Assignon ( Acquired ),FB,2,,,,,,31-...,...,...,...,...-x,-5.030
+BUR,Connor Roberts ( Loaned ),FB,2,,,,,,31-...,...,...,...,...-x,5.030
+CHE,Benoît Badiashile,CB,2,15-...,...-30,,25-...,...-4,12-...,...,...,...,...-5,4.980
+CHE,Ben Chilwell,FB,1,20-...,...-23,7-...,...-25,19-...,...,...,...,...,...-x,10.060
+CHE,Carney Chukwuemeka,CM,3,20-...,...-16,,,24-...,...-27,,,,,1.850
+CHE,Marc Cucurella,FB,2,,,7-...,...,...,....,...,...-1,,,5.030
+CHE,Nicolas Jackson,ST,1,,2-17,,,,,,,,,26.490
+CHE,Reece James,FB,1,1-...,...,...-21,10-...,...,...,...,...,...,...-x,10.060
+CHE,Roméo Lavia,DM,3,1-...,...,...-21,,24-...,"...-11 , 20-...",...,...,...,...-x,1.850
+CHE,Christopher Nkunku,ST,2,1-...,...-27,7-...,...,...,...,...-1,,15-...,...-x,13.250
+CHE,Robert Sánchez,GK,1,,,,,10-...,...,...-20,,,,6.780
+CHE,Thiago Silva,CB,1,,,,6-...,...-10,,,,15-...,...-1,9.950
+CHE,David Datro Fofana ( Loaned ),ST,1,,,,,,15-...,...,...,...,...-x,26.490
+CHE,Armando Broja ( Loaned ),ST,2,,,,,,18-...,...,...,...,...-x,13.250
+CHE,Ian Maatsen ( Loaned ),FB,2,,,,,,22-...,...,...,...,...-x,5.030
+CRY,Joachim Andersen,CB,1,,,10-...,...-4,,,,,,,6.570
+CRY,Nathaniel Clyne,FB,3,,,,,,,,,,12-x,3.350
+CRY,Cheick Doucouré,DM,1,,23-...,...,...,...,...,...,...,...,...-x,8.420
+CRY,Odsonne Édouard,ST,2,,,21-...,...,...-26,,,,,,13.250
+CRY,Eberechi Eze,WM,1,,,7-...,...-1,,,10-...,...-1,,,12.230
+CRY,Marc Guéhi,CB,1,,,,,,,,2-30,,,6.570
+CRY,Rob Holding,CB,3,,,1-...,...,...-15,,,,,,2.190
+CRY,Will Hughes,CM,2,,,14-28,,,,,2-16,,,4.210
+CRY,Sam Johnstone,GK,2,,,,,,,15-28,,,,3.390
+CRY,Jefferson Lerma,DM,2,,,,3-...,...-1,,,,,,4.210
+CRY,Michael Olise,WM,1,12-...,...-30,,,,1-...,...-5,,,,12.230
+CRY,Chris Richards,CB,2,,,21-...,...-2,,,,,,,3.280
+CRY,Adam Wharton ( Acquired ),CM,1,,,,,,29-...,...,...,...,...-12,-8.420
+CRY,Daniel Muñoz ( Acquired ),FB,1,,,,,,30-...,...,...,...,...-x,-10.060
+EVE,Jarrad Branthwaite,CB,1,,,,,,15-...,...-10,,,,9.950
+EVE,Dominic Calvert-Lewin,ST,1,,20-...,...-10,,,,15-...,...-1,,,13.250
+EVE,Seamus Coleman,FB,2,,1-...,...-15,,,,,,10-...,...-x,5.030
+EVE,Arnaut Danjuma,WM,2,,,,20-...,...-30,,,,,,6.110
+EVE,Abdoulaye Doucouré,ST,1,,,,,,,1-20,,,,13.250
+EVE,André Gomes,CM,3,15-...,...-30,,,,,,,,,2.810
+EVE,Idrissa Gueye,DM,1,,,,,10-...,...-5,,,,,8.420
+EVE,Jack Harrison,WM,1,15-...,...-15,,,,,,,,,12.230
+EVE,Vitaliy Mykolenko,FB,1,,,,,,,,,25-...,...-x,10.060
+EVE,Nathan Patterson,FB,1,15-...,...-30,,,,,,15-...,...-15,,10.060
+EVE,João Virgínia,GK,2,,,1-...,...,...-15,,,,,,3.390
+EVE,Ashley Young,FB,2,,,,10-...,...-1,,,,,,5.030
+EVE,Mason Holgate ( Loaned ),CB,3,,,,,,22-...,...,...,...,...-x,3.320
+FUL,Joachim Andersen,CB,1,10-...,...-5,,,1-31,,,1-...,...-1,,9.950
+FUL,Calvin Bassey,CB,2,,,,,10-17,,,,,,4.980
+FUL,Tom Cairney,CM,3,,,,,10-17,,,,,,2.810
+FUL,Timothy Castagne,FB,1,,,,1-30,,5-31,,,,,10.060
+FUL,Raúl Jiménez,ST,1,,10-30,,,,,,,5-30,,13.250
+FUL,Bernd Leno,GK,1,,,,,,,15-...,...-1,,,6.780
+FUL,Rodrigo Muniz,ST,1,,,,,1-31,,10-...,...-1,,,13.250
+FUL,Reiss Nelson,WM,2,,,,,5-...,...,...-12,,,,6.110
+FUL,Harrison Reed,CM,1,,,10-...,...-15,,,1-29,,,,8.420
+FUL,Antonee Robinson,FB,1,,,,,,10-...,...-1,,,,10.060
+FUL,Armando Broja ( Acquired ),ST,2,,,,,,18-...,...,...,...,...-x,-6.620
+FUL,Carlos Vinícius ( Loaned ),ST,3,,,,,,,1-...,...,...,...-x,4.420
+LIV,Thiago Alcântara,CM,3,,,,,,,4-...,...,...,...-x,1.850
+LIV,Trent Alexander-Arnold,FB,1,,,,,,7-31,10-...,...,...-3,,10.060
+LIV,Stefan Baj?eti?,DM,3,,15-...,...,...,...,...,...,...,...-24,,1.850
+LIV,Alisson Becker,GK,1,,,,,,,16-...,...,...-13,,6.780
+LIV,Ben Doak,WM,4,,,,,9-...,...,...,...,...,...-x,3.060
+LIV,Joe Gomez,FB,2,,,,,,,18-...,...,...,...-18,5.030
+LIV,Ryan Gravenberch,CM,2,,,,,,,25-...,...-16,,,2.780
+LIV,Curtis Jones,CM,2,,,,,,,17-...,...-30,,,2.780
+LIV,Diogo Jota,WM,2,,,,,,,17-...,...,...-3,,6.110
+LIV,Ibrahima Konaté,CB,1,,,,,,,,7-...,...-19,,9.950
+LIV,Alexis Mac Allister,CM,1,,,,,,,,,,19-x,5.550
+LIV,Joël Matip,CB,3,,,,,3-...,...,...,...,...,...-x,3.320
+LIV,Fabio Carvalho ( Loaned ),CM,3,,,,,,11-...,...,...,...,...-x,1.850
+LIV,Oxen Beck ( Loaned ),FB,3,,,,,,31-...,...,...,...,...-x,3.350
+LTN,Elijah Adebayo,ST,1,,,,,,,11-...,...,...-26,,13.250
+LTN,Mads Andersen,CB,2,,,20-...,...,...-10,,27-...,...,...,...-x,3.280
+LTN,Ross Barkley,CM,1,,22-...,...-4,,,,,,,,8.420
+LTN,Amari'i Bell,FB,2,,,6-...,...-24,,,,,,,5.030
+LTN,Jacob Brown,ST,2,,,,,,17-...,"...-2 , 4-...",...,...,...-x,6.620
+LTN,Reece Burke,CB,2,11-24,,28-...,...,...,...-12,,,,,3.280
+LTN,Alfie Doughty,FB,1,,,,25-...,...-4,,,,,,10.060
+LTN,Issa Kaboré,FB,1,,,,24-...,...-15,,,,,,10.060
+LTN,Tom Lockyer,CB,1,,,,,16-...,...,...,...,...,...-x,6.570
+LTN,Albert Sambi Lokonga,CM,2,,,,,15-...,...-30,3-...,...-2,,,4.210
+LTN,Teden Mengi,CB,1,,,,,2-5,,4-9,,,,6.570
+LTN,Carlton Morris,ST,1,,,,,,7-11,,,,,13.250
+LTN,Marvelous Nakamba,DM,1,,,,20-...,"...-9 , 11-22 , 29-...",...,...,...,...,...-x,8.420
+LTN,Andros Townsend,WM,2,,,,,5-22,,,,,,12.230
+LTN,Cauley Woodrow,ST,3,,,,24-...,...-22,,,,,,4.420
+LTN,Joe Taylor ( Loaned ),ST,3,,,,,,1-...,...,...,...,...-x,4.420
+LTN,Daiki Hashioka ( Acquired ),CB,2,,,,,,31-...,...,...,...,...-x,-3.280
+MAN,Casemiro,DM,1,,,7-...,...-4,,,,,,,8.420
+MAN,Jonny Evans,CB,3,,,,4-...,...-3,,,,,,3.320
+MAN,Rasmus Højlund,ST,1,,,,11-...,...-26,,18-...,...-30,,,13.250
+MAN,Victor Lindelöf,CB,2,,,,,17-...,...,...-4,,,,4.980
+MAN,Harry Maguire,CB,1,,,,,10-...,...-14,,,,6-x,9.950
+MAN,Lisandro Martínez,CB,1,,20-...,...,...,...,...,...,...,"...-4 , 13-...",...-12,9.950
+MAN,Mason Mount,CM,2,,,,11-...,...-26,,,,,,4.210
+MAN,Marcus Rashford,WM,1,,,,,,28-...,...-11,,,,12.230
+MAN,Luke Shaw,FB,1,,,,,,,18-...,...,...,...-x,10.060
+MNC,Manuel Akanji,CB,2,,,,,4-11,,,,,,3.280
+MNC,Nathan Aké,CB,2,,10-...,...-5,,1-15,,,,,,3.280
+MNC,Oscar Bobb,WM,3,,,15-...,...,...,...,...-1,,,,4.080
+MNC,Kevin De Bruyne,CM,1,11-...,...,...,...,...-31,,,,,,8.420
+MNC,Phil Foden,WM,1,,,,,1-11,,,,,,12.230
+MNC,Jack Grealish,WM,2,,27-...,...-15,,,,,,,,6.110
+MNC,Mateo Kova?i?,CM,2,,,,20-...,...-20,,,,,,4.210
+MNC,Rodri,DM,1,,28-...,...,...,...,...,...,...,...,...-x,8.420
+MNC,John Stones,CB,1,15-...,...-20,,,3-...,...-15,,,,,6.570
+NEW,Elliot Anderson,WM,3,,1-...,...-25,,,,,,,,4.080
+NEW,Harvey Barnes,WM,2,,15-...,...,...,...,...,...,...-1,,,6.110
+NEW,Sven Botman,CB,1,,10-...,...,...-5,,15-...,...,...,...,...-x,9.950
+NEW,Dan Burn,FB,1,,,25-...,...-30,,,,,,,10.060
+NEW,Alexander Isak,ST,1,15-...,...-1,10-...,...-15,,,1-...,...-10,,,26.490
+NEW,Joelinton,CM,1,10-...,...-5,,25-...,...,"...-5 , 15-...",...,...,...,...-x,5.550
+NEW,Javier Manquillo,FB,3,10-...,...-10,,,,,,,,,3.350
+NEW,Jacob Murphy,WM,2,,20-...,...,...-10,,,,,,,6.110
+NEW,Nick Pope,GK,1,,,20-...,...,...,...,...,...,...-15,,6.780
+NEW,Matt Targett,FB,2,1-...,...-15,,,5-...,...-30,,,,,5.030
+NEW,Kieran Trippier,FB,1,,,,20-...,...-10,,,5-...,...-10,,10.060
+NEW,Joe Willock,CM,2,5-...,...,...-1,,,10-...,...-20,,,,2.780
+NEW,Callum Wilson,ST,2,,2-...,...-20,,1-...,...-25,,,,,13.250
+NFO,Ola Aina,FB,1,,16-30,,,5-30,,,,,,10.060
+NFO,Taiwo Awoniyi,ST,1,,2-30,,11-30,,,1-15,,,,26.490
+NFO,Willy Boly,CB,1,,,,12-28,23-...,...-14,17-28,,,,9.950
+NFO,Danilo,CM,1,,,21-31,,,1-20,,,13-17,,5.550
+NFO,Nicolás Domínguez,CM,1,,,,,5-26,,,10-31,,,5.550
+NFO,Anthony Elanga,WM,1,,,29-...,...-5,,,,,,,12.230
+NFO,Ibrahim Sangaré,DM,1,,,,12-30,,,,,,,5.550
+NFO,Nuno Tavares,FB,2,,1-...,...-1,,10-30,,,,21-...,...-x,5.030
+NFO,Matt Turner,GK,1,,,,12-25,,,28-...,...-15,,,6.780
+NFO,Chris Wood,ST,2,12-31,,,,,,,,,,13.250
+NFO,Gonzalo Montiel ( Loaned ),FB,2,,,,,,25-...,...,...,...,...-x,5.030
+NFO,Matz Sels ( Acquired ),GK,1,,,,,,31-...,...,...,...,...-x,-6.780
+NFO,Gio Reyna ( Acquired ),ST,2,,,,,,31-...,...,...,...,...-x,-13.250
+SHU,Ché Adams,ST,1,15-30,,,,20-...,...-10,,,,,26.490
+SHU,Stuart Armstrong,CM,1,,,,,5-20,,,,,,5.550
+SHU,Gavin Bazunu,GK,1,,,,,,,,1-...,...,...-x,6.780
+SHU,Jan Bednarek,CB,1,,,,,,15-...,...-3,,,,9.950
+SHU,Shea Charles,DM,2,,,,,,10-25,,,,,4.210
+SHU,Flynn Downes,DM,1,,,20-...,...-4,,,,,,,5.550
+SHU,Samuel Edozie,WM,2,,,15-30,,,,,,,,6.110
+SHU,Ryan Fraser,WM,2,,5-20,,,,,,,,,6.110
+SHU,Taylor Harwood-Bellis,CB,1,,,,,,,,,1-28,,9.950
+SHU,Juan Larios,FB,3,1-...,...,...,...,...-31,,,,,,3.350
+SHU,Ryan Manning,FB,1,,,,,10-...,...-1,,,,,10.060
+SHU,Will Smallbone,CM,1,,,,,,15-...,...-10,,,,5.550
+SHU,Jack Stephens,CB,2,,10-...,...-5,,,,,,,,4.980
+SHU,Ross Stewart,ST,2,1-...,...,...,...,...,...-31,,,1-15,,13.250
+SHU,Ben Brereton Díaz ( Acquired ),ST,1,,,,,,20-...,...,...,...,...-x,-26.490
+SHU,Mason Holgate ( Acquired ),CB,3,,,,,,22-...,...,...,...,...-x,-3.320
+TOT,Rodrigo Bentancur,CM,2,,,,11-...,...-3,,10-...,...,...,...-x,4.210
+TOT,Ben Davies,FB,2,,,,,,14-...,...,...-2,,,5.030
+TOT,Fraser Forster,GK,2,,,,,,31-...,...,...,...,...-x,3.390
+TOT,James Maddison,ST,1,,,,6-...,...,...-14,,,,,13.250
+TOT,Pape Matar Sarr,CM,2,,,,,,14-...,...-3,,,,4.210
+TOT,Ivan Periši?,WM,3,,24-...,...,...,...,...,...,...,...,...-x,4.080
+TOT,Ashley Phillips,CB,3,,,,,23-...,...,...-3,,,,3.320
+TOT,Richarlison,ST,1,,,,,10-...,...-31,,10-...,...,...-x,13.250
+TOT,Manor Solomon,WM,2,13-...,...,...,...-26,,14-...,...,...,...,...-x,6.110
+TOT,Micky van de Ven,CB,1,,,,6-...,...,...-14,,,,,9.950
+TOT,Alejo Véliz,ST,3,,,,,31-...,...,...,...,...-13,,4.420
+TOT,Timo Werner ( Acquired ),ST,2,,,,,,9-...,...,...,...,...-x,-6.620
+TOT,Sergio Reguilón ( Loaned ),FB,2,,,,,,30-...,...,...,...,...-x,5.030
+WHU,Nayef Aguerd,CB,1,,24-...,...-25,,,,,,,,9.950
+WHU,Michail Antonio,ST,1,,,,,11-...,...,...,...,...,...-x,13.250
+WHU,Jarrod Bowen,ST,1,,,,,,24-30,,,,,13.250
+WHU,Vladimír Coufal,FB,1,,,,,,,25-26,,,,10.060
+WHU,?ukasz Fabia?ski,GK,2,,,,,,2-24,,,,,3.390
+WHU,Niclas Füllkrug,ST,2,,,,,,12-...,...,...-31,,,6.620
+WHU,Konstantinos Mavropanos,CB,2,,,,,,,,,11-...,...-x,4.980
+WHU,Lucas Paquetá,WM,1,,,,,,,20-25,,,,12.230
+WHU,Crysencio Summerville,WM,2,,,,,,16-...,...,...-31,,,6.110
+WHU,Aaron Wan-Bissaka,FB,2,15-...,...,...,...,...,...,...,...,...-24,,5.030
+WHU,Kurt Zouma,CB,1,,,,3-...,...-15,,,,,,9.950
+WOL,Jean-Ricner Bellegarde,CM,2,,20-...,...-1,,,,,,,,4.210
+WOL,Matheus Cunha,ST,1,,,,,,31-...,...,...-30,,,26.490
+WOL,Craig Dawson,CB,1,,,,1-...,...-1,15-...,...-3,,,,6.570
+WOL,Tommy Doyle,CM,2,,,,,,,12-28,,,,4.210
+WOL,Enso González,WM,3,,,,,,5-...,...,...,...,...-x,4.080
+WOL,Hwang Hee-Chan,WM,1,,,,,9-...,...-20,10-...,...,...-5,,12.230
+WOL,Joe Hodge,DM,3,,10-...,...-10,,,,,,,,2.810
+WOL,Sam Johnstone,GK,3,,,,,15-...,...-10,,,,,2.260
+WOL,Pedro Neto,WM,1,,,28-...,...-25,,,,16-...,...,...-x,12.230
+WOL,Noha Lemina ( Acquired ),CM,3,,,,,,31-...,...,...,...,...-x,-2.810
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+TEAM,PLAYER,POSITION,DEPTH,AUG ( 8 ),SEP ( 9 ),OCT ( 10 ),NOV ( 11 ),DEC ( 12 ),JAN ( 1 ),FEB ( 2 ),MAR ( 3 ),APR ( 4 ),MAY ( 5 ),CALC_VALUE
+ARS,Riccardo Calafiori,CB,2,,,1-20,,1-20,,1-...,...-1,,,4.980
+ARS,Kai Havertz,ST,1,,,,,,10-25,,,5-...,...-x,26.490
+ARS,Gabriel Jesus,ST,2,,,,,,,,1-...,...,...-x,13.250
+ARS,Gabriel Magalhães,CB,1,,,,10-...,"...-1 , 15-29",,,,,,9.950
+ARS,Gabriel Martinelli,WM,1,,,,,,,,,10-...,...-x,12.230
+ARS,Mikel Merino,CM,2,10-...,...-10,,,,,,,1-10,,4.210
+ARS,Martin Ødegaard,CM,1,,,,,,,1-...,...,...-1,,8.420
+ARS,Thomas Partey,DM,2,,,,,,,,1-8,,,8.420
+ARS,Declan Rice,DM,1,,,,15-30,,,,,,,16.830
+ARS,Bukayo Saka,WM,1,,,,,1-15,,,1-...,...,...-1,12.230
+ARS,William Saliba,CB,1,,,,,,15-29,,,,,9.950
+ARS,Jurrien Timber,FB,1,,10-20,,,,5-30,,8-22,,,10.060
+ARS,Takehiro Tomiyasu,FB,2,1-...,...,...-15,,,,10-...,...,...,...-x,5.030
+ARS,Ben White,FB,1,,1-30,,5-20,,12-...,...,...,...-15,,10.060
+ARS,Oleksandr Zinchenko,FB,2,,,10-...,...-20,,,5-25,,,,5.030
+AVL,Leon Bailey,WM,1,,,,,1-28,,,,,,24.450
+AVL,Ross Barkley,CM,2,,,,,,15-...,...,...,...-10,,4.210
+AVL,Matty Cash,FB,2,,,,,,,,1-...,...-5,,5.030
+AVL,Ezri Konsa,CB,1,,,,,,,18-...,...-10,,,9.950
+AVL,Emiliano Martínez,GK,1,10-23,,,,,,,,,,6.780
+AVL,Tyrone Mings,CB,1,,,,5-...,...-15,,,,,,9.950
+AVL,Jacob Ramsey,CM,2,,,,,10-...,...-15,,,,,4.210
+AVL,Marcus Rashford,ST,2,,,,,,,,,20-...,...-x,6.620
+AVL,Youri Tielemans,CM,1,,,,,,,,,,5-25,8.420
+AVL,Ollie Watkins,ST,1,,,,,,,,,12-...,...-5,13.250
+BHA,Lewis Dunk,CB,1,,,,,,,,,5-...,...-4,9.950
+BHA,Pervis Estupiñán,FB,1,,,,,3-28,,,,,,10.060
+BHA,Jack Hinshelwood,CM,2,,,,,,,,,,10-x,4.210
+BHA,Ferdi Kadioglu,FB,2,,,,,,,1-...,...,...-10,,5.030
+BHA,Tariq Lamptey,FB,1,,,5-...,...-15,,,,10-...,...-20,,10.060
+BHA,Solly March,WM,2,,1-...,...,...-10,,,,,,,6.110
+BHA,James Milner,DM,3,24-...,...,...,...,...,...,...,...-17,,,2.810
+BHA,Jakub Moder,DM,3,,,,,,,,,,18-x,2.810
+BHA,Matt O'Riley,CM,2,20-...,...,...-25,,,,,,,,4.210
+BHA,João Pedro,ST,1,,12-...,...,...-30,,,,,,,13.250
+BHA,Georginio Rutter,ST,1,,,,20-...,...,...-2,,,,,13.250
+BHA,Jason Steele,GK,2,,,,,,,14-...,...-5,,,3.390
+BHA,Joël Veltman,FB,2,,,,,,,,,12-...,...-1,5.030
+BHA,Adam Webster,CB,2,,,,,,15-...,...,...,...,...-x,4.980
+BHA,Danny Welbeck,ST,1,,,,1-...,...-10,,,,,,13.250
+BHA,Diego Gómez ( Acquired ),CM,3,,,,,,1-...,...,...,...,...-x,-2.810
+BOU,Julián Araujo,FB,2,21-...,...-15,,,,,,,,,10.060
+BOU,Ryan Christie,CM,1,,,,,10-...,...-15,,,,,8.420
+BOU,Dango Ouattara,ST,2,,,,,,,1-...,...-1,,,4.370
+BOU,Alex Scott,CM,1,14-...,...-28,,,,10-...,...-22,,,,8.420
+BOU,Marcos Senesi,CB,1,,,5-...,...-16,,,,,,,6.570
+BOU,Luis Sinisterra,ST,1,,1-...,...-20,,,,,15-...,...-12,,8.740
+BOU,Enes Ünal,ST,2,,,,1-...,...-1,,,,,,4.370
+BOU,Matai Akinmboni ( Acquired ),CB,3,,,,,,3-...,...,...,...,...-x,-2.190
+BOU,Julio Soler ( Acquired ),CM,3,,,,,,7-...,...,...,...,...-x,-2.810
+BRE,Kristoffer Ajer,CB,1,31-...,...-13,20-...,...,"...-7 , 22-...",...-24,,,,"5-15 , 17-24",6.570
+BRE,Fábio Carvalho,ST,2,,,,,,,,8-...,...,...-18,6.620
+BRE,Josh Dasilva,CM,2,,,,,,31-...,...,...,...,...-x,8.420
+BRE,Rico Henry,FB,1,,,,,,,,8-...,...-4,,10.060
+BRE,Aaron Hickey,FB,1,,,20-...,...,...,...,...,...,...,...-x,10.060
+BRE,Vitaly Janelt,DM,1,,,,,,,,,29-...,...-x,8.420
+BRE,Mathias Jensen,CM,1,,,,,,,17-...,"...-8 , 14-...",...-4,,16.830
+BRE,Christian Nørgaard,DM,1,,,,,,,21-...,...-8,,,8.420
+BRE,Igor Thiago,ST,1,1-...,...,...,...,...,...,...,...,...,...-x,13.250
+BRE,Ryan Trevitt,CM,3,,,,,,,,,3-...,...-x,5.610
+BRE,Michael Kayode ( Acquired ),FB,3,,,,,,24-...,...,...,...,...-x,-3.350
+BRE,Michael Olakigbe ( Loaned ),WM,3,,,,,,31-...,...,...,...,...-x,4.080
+CHE,Aaron Anselmino,CB,3,,,,1-...,...,...-10,,,,,3.320
+CHE,Benoît Badiashile,CB,2,,,,,12-...,...-25,,,,,4.980
+CHE,Trevoh Chalobah,CB,2,,,18-...,...-30,,,,,,,4.980
+CHE,Carney Chukwuemeka,CM,2,,,,,,,,8-...,...,...-1,4.210
+CHE,Wesley Fofana,CB,1,10-...,...,...,...,...,...,...,...,...-1,,9.950
+CHE,Reece James,FB,1,,15-...,...,...-10,,20-...,...,...-25,,,10.060
+CHE,Omari Kellyman,ST,3,,,5-...,...,...,...,...-15,,,,8.830
+CHE,Roméo Lavia,DM,2,20-...,...,...,...,...-5,,,,,,8.420
+CHE,Christopher Nkunku,ST,1,,22-...,...,...,...-10,,1-...,...,...-15,,26.490
+CRY,Cheick Doucouré,DM,2,,10-...,...-30,,,,,,,,8.420
+CRY,Eberechi Eze,ST,1,,,,10-...,...,...-10,,,,,26.490
+CRY,Matheus França,ST,2,15-...,...,...-1,,,,,,,,13.250
+CRY,Marc Guéhi,CB,1,,,25-...,...,...-10,,,,,25-x,6.570
+CRY,Will Hughes,CM,2,,,,,,,1-...,...-15,,,8.420
+CRY,Jefferson Lerma,DM,1,,,,1-...,...-20,,,,,,16.830
+CRY,Adam Wharton,CM,1,,,,1-...,...,...,...-15,,,18-x,16.830
+EVE,Jarrad Branthwaite,CB,1,,,,,,10-...,...-28,,,,9.950
+EVE,Seamus Coleman,FB,2,1-30,,,,,,15-...,...,...-1,,5.030
+EVE,Lewis Dobbin,ST,3,,5-...,...-20,,,,,,,,4.420
+EVE,James Garner,CM,2,,,,,,,,,12-...,...-20,4.210
+EVE,Jack Harrison,WM,2,,,,,,,1-...,...-15,,,6.110
+EVE,Vitaly Mykolenko,FB,1,,,,,,,,,1-...,...-x,10.060
+EVE,Amadou Onana,CM,1,,,,10-...,...-1,,,,,,8.420
+EVE,Nathan Patterson,FB,2,1-...,...-10,,,,,,10-...,...,...-20,5.030
+EVE,James Tarkowski,CB,1,,,,,,,,5-...,...,...-x,9.950
+EVE,Orel Mangala ( Loaned ),CM,2,30-...,...,...,...,...,...,...,...,...,...-x,4.210
+EVE,Armando Broja ( Loaned ),ST,2,31-...,...,...,...,...,...,...,...,...,...-x,6.620
+FUL,Joachim Andersen,CB,1,,,,23-...,...-14,,,,,,9.950
+FUL,Timothy Castagne,FB,1,,,,,,,10-...,...-15,,,10.060
+FUL,Rodrigo Muniz,ST,1,,,,,,,,1-29,,,13.250
+FUL,Reiss Nelson,WM,2,,,,,,15-...,...-28,,,,6.110
+FUL,Harrison Reed,DM,1,,,,,1-...,...-31,,,,,8.420
+FUL,Kenny Tete,FB,2,,,,10-...,...-24,,,,,,5.030
+IPS,Nathan Broadhead,ST,2,,,,,,,,,,18-31,6.620
+IPS,Wes Burns,WM,2,,,,,,,,,,18-31,6.110
+IPS,Harry Clarke,FB,2,,,26-...,...-2,,,,,5-30,,5.030
+IPS,Liam Delap,ST,1,,,,,21-31,,,,,,13.250
+IPS,George Hirst,ST,2,,,,,21-...,...,...-15,,,,6.620
+IPS,Omari Hutchinson,WM,1,,,,,,,,,,10-19,12.230
+IPS,Sam Morsy,CM,1,,,,,,19-31,,,,,8.420
+IPS,Chiedozie Ogbene,WM,2,,,,,21-...,...,...-1,,,,6.110
+IPS,Jaden Philogene,WM,1,,,,,,,,,,18-31,12.230
+IPS,Sammie Szmodics,ST,1,,,,,7-14,,,,,,13.250
+IPS,Conor Townsend,FB,2,,,,,,,,,,18-31,5.030
+IPS,Axel Tuanzebe,CB,2,,,,,21-...,...-31,15-22,,,,4.980
+LEI,Facundo Buonanotte,CM,2,,,,,,,,15-...,...-20,,4.210
+LEI,Conor Coady,CB,1,,,,10-...,...-1,,,,,,9.950
+LEI,Abdul Fatawu,WM,1,24-...,...,...,...-10,,,,,,,12.230
+LEI,Mads Hermansen,GK,1,,1-...,...-5,,,,,,,,6.780
+LEI,Stephy Mavididi,WM,1,,,,,,10-...,...-5,,,,12.230
+LEI,Ricardo Pereira,FB,1,10-...,...,...-25,,,,1-...,...,...,...-18,10.060
+LEI,Jamie Vardy,ST,1,,,,,10-...,...-15,,,,,26.490
+LIV,Trent Alexander-Arnold,FB,1,,,,10-...,...-1,,,,,,10.060
+LIV,Alisson Becker,GK,1,,,15-...,...-24,,,,,,,6.780
+LIV,Conor Bradley,FB,2,,,,1-...,...,...,...,...-31,,,5.030
+LIV,Federico Chiesa,WM,2,,10-...,...,...-30,,5-...,...-28,,,,6.110
+LIV,Harvey Elliott,CM,2,,5-...,...,...-24,,,,,,,4.210
+LIV,Cody Gakpo,ST,2,,5-20,,,,,,,,,6.620
+LIV,Joe Gomez,CB,2,,,,,,,18-...,...,...,...-x,4.980
+LIV,Curtis Jones,CM,2,20-...,...-15,,,,,,,,,4.210
+LIV,Diogo Jota,ST,1,,,20-...,...,...-1,,15-...,...,...,...-x,13.250
+LIV,Ibrahima Konaté,CB,1,,,,,1-...,...-1,,,,,9.950
+LIV,Alexis Mac Allister,CM,1,,,,,,,,,,10-x,8.420
+LIV,Marcelo Pitaluga ( Loaned ),GK,3,,,,,,6-...,...,...,...,...-x,2.260
+MAN,Christian Eriksen,CM,2,,,,,,,,1-...,...,...-24,4.210
+MAN,Jonny Evans,CB,2,,1-...,...-1,,,,,,,,4.980
+MAN,Alejandro Garnacho,WM,1,,,25-...,...-15,,,,,,,12.230
+MAN,Rasmus Højlund,ST,1,4-...,...-20,,,,,,,,,13.250
+MAN,Victor Lindelöf,CB,2,,,,,,15-...,...,...,...,...-24,4.980
+MAN,Harry Maguire,CB,1,,,5-...,...-25,,,,,,,9.950
+MAN,Tyrell Malacia,FB,2,15-...,...,...,...-10,,,,,,,5.030
+MAN,Kobbie Mainoo,CM,1,,,20-...,...,...-15,,,,,,8.420
+MAN,Lisandro Martínez,CB,1,,,,10-...,...,...,...,...,...-15,,9.950
+MAN,Noussair Mazraoui,FB,1,,,27-...,...,...-10,,,,,,10.060
+MAN,Mason Mount,CM,1,,14-30,22-...,...-10,,,,,,,8.420
+MAN,Luke Shaw,FB,1,14-...,...,...-20,5-...,...,...,...-1,,,,10.060
+MAN,Leny Yoro,CB,3,1-...,...,...,...-15,,,,,,,3.320
+MNC,Manuel Akanji,CB,2,,12-...,...-28,,,,,,,,4.980
+MNC,Nathan Aké,FB,1,,,5-...,...,...-14,,,,,,10.060
+MNC,Oscar Bobb,ST,2,10-...,...,...,...,...-5,,,,,,13.250
+MNC,Kevin De Bruyne,CM,1,,,,,,,1-...,...,...-30,,16.830
+MNC,Rúben Dias,CB,1,,,18-...,...-5,1-...,...-16,,,,,9.950
+MNC,Mateo Kova?i?,CM,2,,,,10-...,...,...-27,,,,,8.420
+MNC,Rodri,DM,1,1-24,,,,,,,,,,8.420
+MNC,Savinho,WM,1,17-24,,,,,,,,,,12.230
+MNC,John Stones,CB,1,30-...,...,...-10,15-...,...,...-3,,,,,9.950
+MNC,Nico González ( Acquired ),CM,2,,,,,,,3-...,...,...,...-x,-8.420
+MNC,Omar Marmoush ( Acquired ),ST,2,,,,,,,3-...,...,...,...-x,-13.250
+NEW,Harvey Barnes,WM,2,,,,,,14-...,...-15,,,,12.230
+NEW,Sven Botman,CB,1,1-...,...,...,...,...-15,,10-...,...-1,,,9.950
+NEW,Dan Burn,FB,1,,,,,,,1-22,,,,10.060
+NEW,Anthony Gordon,WM,1,,,,,,,,14-25,,,24.450
+NEW,Lewis Hall,FB,2,,,,,,,,1-31,,,5.030
+NEW,Jamaal Lascelles,CB,2,1-...,...,...,...,...,...,...,...-1,,,4.980
+NEW,Lewis Miley,CM,3,1-...,...,...,...-10,,,,,,,5.610
+NEW,Nick Pope,GK,1,,14-...,...,...,...,...-2,,,,,6.780
+NEW,Matt Targett,FB,3,1-...,...,...-15,,,,,,,,3.350
+NEW,Joe Willock,CM,2,1-...,...,...,...-10,,,,,,,8.420
+NEW,Callum Wilson,ST,2,1-...,...-30,,,10-...,...-25,,,,,13.250
+NFO,Ola Aina,FB,1,,,,,,,,,15-...,...-24,10.060
+NFO,Taiwo Awoniyi,ST,1,18-...,...,...,...,...-15,,22-...,...,...,...-x,26.490
+NFO,Danilo,DM,2,18-...,...,...,...,...-1,,,,,,4.210
+NFO,Nicolás Domínguez,CM,2,,,,,,,,10-...,...-5,,8.420
+NFO,Eric Moreira,FB,3,,,,,,,,,20-...,...-18,3.350
+NFO,Murillo,CB,1,,,,,,,,,,1-10,9.950
+NFO,Ibrahim Sangaré,DM,2,30-...,...,...,...-30,,,,,,,4.210
+SOU,Jan Bednarek,CB,1,,,,,,,3-...,...,...,...-x,9.950
+SOU,Flynn Downes,CM,1,,,,,,,,15-...,...-19,,8.420
+SOU,Ryan Fraser,WM,2,,,21-...,...-25,,,,,27-...,...-x,6.110
+SOU,Aaron Ramsdale,GK,1,,,,,,,,,2-19,,6.780
+SOU,Will Smallbone,CM,2,,,,,,,,,2-...,...-x,4.210
+SOU,Jack Stephens,CB,2,,15-...,...,...-5,,,,,,,4.980
+SOU,Nathan Wood,CB,2,,,,,15-...,...-20,,,,,4.980
+SOU,Welington ( Acquired ),CB,3,,,,,,1-...,...,...,...,...-x,-3.320
+SOU,Joachim Kayi Sanda ( Acquired ),CM,3,,,,,,9-...,...,...,...,...-x,-2.810
+TOT,Rodrigo Bentancur,CM,1,,,,1-...,...,...-10,,,,,8.420
+TOT,Lucas Bergvall,CM,2,,,,,,,,5-...,...,...-x,4.210
+TOT,Ben Davies,CB,2,,,,,1-...,...,...-10,,,,4.980
+TOT,Radu Dr?gu?in,CB,2,,,,10-...,...-15,,,,,,4.980
+TOT,Dejan Kulusevski,WM,1,,,,,,15-...,...,...-1,15-...,...-x,12.230
+TOT,James Maddison,CM,1,10-...,...,...,...-15,,,,,1-...,...-x,8.420
+TOT,Wilson Odobert,WM,2,,,,,,10-...,...,...-20,,,6.110
+TOT,Richarlison,ST,1,,,,25-...,...,...,...-15,,,,13.250
+TOT,Cristian Romero,CB,1,,,5-...,...,...-10,,,,,,9.950
+TOT,Dane Scarlett,ST,3,20-...,...,...-5,,,,,,,,4.420
+TOT,Heung-min Son,WM,1,,,,,,,20-...,...-30,,,12.230
+TOT,Destiny Udogie,FB,1,,,,,,,15-...,...,...,...-x,10.060
+TOT,Micky van de Ven,CB,1,,1-...,...,...-20,,,,10-...,...,...-22,9.950
+TOT,Guglielmo Vicario,GK,1,,,,,,,1-...,...,...-10,,6.780
+TOT,Timo Werner,WM,2,1-10,,,,,,,,,,6.110
+TOT,Antonín Kinský ( Acquired ),GK,2,,,,,,5-...,...,...,...,...-x,-3.390
+WHU,Michail Antonio,ST,2,,,,10-...,...-5,12-...,...,...,...,...-x,13.250
+WHU,Jarrod Bowen,WM,1,,,,,,24-...,...-13,,,,12.230
+WHU,Vladimír Coufal,FB,2,,,,,,,25-...,...-13,,,5.030
+WHU,Niclas Füllkrug,ST,2,,,3-24,,,12-...,...,...-31,,,13.250
+WHU,Konstantinos Mavropanos,CB,2,1-22,,,,,,,,,,4.980
+WHU,Lucas Paquetá,WM,1,,,,,,,20-...,...-13,,,12.230
+WHU,Crysencio Summerville,WM,1,,,,,,16-...,...,...,...,...-x,12.230
+WHU,Aaron Wan-Bissaka,FB,1,15-...,...-10,,,,,25-...,...,...-24,,10.060
+WOL,Leon Chiwone,WM,3,,1-...,...,...,...,...,...,...,...,...-x,4.080
+WOL,Tommy Doyle,CM,2,,,,,,,,1-25,,,8.420
+WOL,Sam Johnstone,CB,2,,,,5-...,...,...-10,,,,,3.280
+WOL,Sasa Kalajdzic,ST,2,15-...,...,...,...,...,...,...,...,...,...-x,13.250
+WOL,Enso Medina,CB,3,,,,,,10-...,...,...-20,,,2.190
+WOL,Yerson Mosquera,CB,1,,,10-...,...,...-15,,1-...,...,...-10,,6.570
+WOL,Pablo Sarabia,GK,2,,,,,20-...,...,...-5,,,,3.390
+WOL,Jorgen Strand Larsen,ST,2,,,,,,,,,5-...,...-5,13.250
+WOL,Adama Traoré,WM,2,,,,,,,15-...,...-10,,,6.110
+WOL,Daniel Podence ( Loaned ),WM,2,,3-...,...,...,...,...,...,...,...,...-x,6.110
+WOL,Emmanuel Agbadou ( Acquired ),CB,2,,,,,,9-...,...,...,...,...-x,-3.280
